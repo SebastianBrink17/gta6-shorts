@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T21:08:12+00:00",
+  "updated": "2026-11-29T22:19:59+00:00",
   "videos": [
     {
       "id": "002-lucia-went-back",
@@ -12,6 +12,19 @@
       "views": 0,
       "likes": 0,
       "comments": 0
+    },
+    {
+      "id": "003-lucias-early-release-gta-6",
+      "title": "Lucia's Early Release in GTA 6",
+      "created": "2026-11-29T22:19:59+00:00",
+      "status": "scheduled",
+      "duration": 36.1,
+      "voice": "piper",
+      "youtube_id": "u0TRPqM_mlY",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "publish_at": "2026-11-30T05:00:00Z"
     }
   ],
   "channel_history": [
