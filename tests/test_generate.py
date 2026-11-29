@@ -65,6 +65,28 @@ class TranscriptTests(unittest.TestCase):
         self.assertEqual(blocks[3][1], "2 minutes. Where are you? Got it.")
         self.assertEqual(blocks[4][1], "Late line.")
 
+    def test_parse_glued_lines(self):
+        # How the transcript looks when YouTube pastes time, spoken duration and text together.
+        text = "\n".join([
+            "0.130 sekunderOkay.",
+            "0.170 sekunder[ __ ]",
+            "1.011 sekundYou okay, miss? You know this guy?",
+            "10.4410 sekunderHey. Hey. I just realized that I left my money in my car.",
+            "10.5210 sekunder2 minutes. Where are you? Got it.",
+            "59.0259 sekunderJason, it's me.",
+        ])
+        blocks = generate.parse_transcript(text)
+        self.assertEqual([b[0] for b in blocks], [13, 17, 61, 644, 652, 3542])
+        self.assertEqual(blocks[0][1], "Okay.")
+        self.assertEqual(blocks[2][1], "You okay, miss? You know this guy?")
+        self.assertEqual(blocks[3][1], "Hey. Hey. I just realized that I left my money in my car.")
+        self.assertEqual(blocks[4][1], "2 minutes. Where are you? Got it.")
+        self.assertEqual(blocks[5][1], "Jason, it's me.")
+
+    def test_number_inside_a_block_is_not_a_time_stamp(self):
+        blocks = generate.parse_transcript("10.00\nFirst line.\n2.50 is all I have.\n10.05\nNext.")
+        self.assertEqual(blocks, [(600, "First line. 2.50 is all I have."), (605, "Next.")])
+
     def test_chunks_keep_every_block_in_order(self):
         blocks = [(i, "word " * 20) for i in range(50)]
         chunks = generate.chunk_blocks(blocks, max_chars=500)
