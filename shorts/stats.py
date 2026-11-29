@@ -23,7 +23,7 @@ import sys
 import urllib.error
 import urllib.parse
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 API = "https://www.googleapis.com/youtube/v3/"
@@ -127,9 +127,24 @@ def apply_stats(videos: list[dict], stats: dict, today: str) -> None:
         if not s:
             continue
         video.update(s)
+        video["status"] = "published"  # public numbers exist, so the video is live
         history = [h for h in video.get("history", []) if h.get("date") != today]
         history.append({"date": today, "views": s["views"]})
         video["history"] = history[-60:]
+
+
+def mark_not_public(videos: list[dict], stats: dict, now: datetime) -> None:
+    """A scheduled upload that is still not public well after its publish time was either
+    deleted by the owner or is held private by YouTube. Public data cannot tell which."""
+    for video in videos:
+        if video.get("status") != "scheduled" or video.get("youtube_id") in stats:
+            continue
+        try:
+            due = datetime.strptime(str(video.get("publish_at", "")), "%Y-%m-%dT%H:%M:%SZ")
+        except ValueError:
+            continue
+        if now - due.replace(tzinfo=timezone.utc) > timedelta(hours=12):
+            video["status"] = "not public"
 
 
 def add_channel_day(history: list[dict], channel: dict, today: str) -> list[dict]:
@@ -157,8 +172,18 @@ def build_report(data: dict, today: str) -> dict:
                      f"{cur['views'] - prev['views']:+d} views since {prev['date']})")
         lines.append(line)
 
-    published = [v for v in videos if v.get("youtube_id")]
+    hidden = ("scheduled", "not public")
+    published = [v for v in videos if v.get("youtube_id") and v.get("status") not in hidden]
     lines.append(f"Shorts: {len(videos)} created, {len(published)} published")
+
+    for video in videos:
+        if video.get("status") == "scheduled":
+            lines.append(f"Scheduled: {video.get('title', video.get('id'))} "
+                         f"(goes public {video.get('publish_at', 'soon')} unless you delete it)")
+    gone = [str(v.get("title", v.get("id"))) for v in videos if v.get("status") == "not public"]
+    if gone:
+        lines.append("Not public after the publish time (deleted, or held private by YouTube): "
+                     + "; ".join(gone))
 
     for video in sorted(published, key=lambda v: v.get("views", 0), reverse=True)[:5]:
         h = video.get("history", [])
@@ -194,7 +219,9 @@ def main() -> int:
     uploads = fetch_uploads(channel["uploads"], key)
     matched = match_uploads(data["videos"], uploads)
     ids = [v["youtube_id"] for v in data["videos"] if v.get("youtube_id")]
-    apply_stats(data["videos"], fetch_stats(ids, key) if ids else {}, today)
+    found = fetch_stats(ids, key) if ids else {}
+    apply_stats(data["videos"], found, today)
+    mark_not_public(data["videos"], found, now)
     data["channel_history"] = add_channel_day(data.get("channel_history", []), channel, today)
     data["daily_report"] = build_report(data, today)
     data["updated"] = now.isoformat(timespec="seconds")
