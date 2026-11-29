@@ -166,6 +166,14 @@ class DraftTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             generate.read_reply(b'{"error": "nope"}')
 
+    def test_gemini_text(self):
+        data = {"candidates": [{"content": {"parts": [{"text": '{"shorts": '}, {"text": "[]}"}]}}]}
+        self.assertEqual(generate.gemini_text(data), '{"shorts": []}')
+        with self.assertRaises(ValueError):
+            generate.gemini_text({"promptFeedback": {"blockReason": "SAFETY"}})
+        with self.assertRaises(ValueError):
+            generate.gemini_text({"candidates": [{"content": {"parts": [{"text": " "}]}}]})
+
     def test_next_number(self):
         self.assertEqual(generate.next_number([]), 1)
         self.assertEqual(generate.next_number(["001-a.json", "003-b.json", "notes.json"]), 4)
