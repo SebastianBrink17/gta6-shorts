@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T22:30:12+00:00",
+  "updated": "2026-11-29T22:41:25+00:00",
   "videos": [
     {
       "id": "002-lucia-went-back",
@@ -34,6 +34,19 @@
       "duration": 38.0,
       "voice": "piper",
       "youtube_id": "X4utJ7s1pPg",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "publish_at": "2026-11-30T05:00:00Z"
+    },
+    {
+      "id": "005-donnie-smuggling-rescue-gta-6",
+      "title": "A Smuggling Job Gone Wrong in GTA 6",
+      "created": "2026-11-29T22:41:25+00:00",
+      "status": "scheduled",
+      "duration": 33.03,
+      "voice": "piper",
+      "youtube_id": "pK-cZ_a7wM8",
       "views": 0,
       "likes": 0,
       "comments": 0,
