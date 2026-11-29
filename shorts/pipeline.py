@@ -69,6 +69,25 @@ def pick(script_id: str, allow_draft: bool):
     return None, None
 
 
+def cmd_clips(args, cfg) -> int:
+    """Print the footage files the next script needs, one per line.
+
+    The workflow uses this to download only those files instead of the whole library.
+    """
+    _, s = pick(args.id, args.allow_draft)
+    if s is None:
+        return 0
+    names = []
+    for line in s.get("lines", []):
+        if isinstance(line, dict) and line.get("clip"):
+            name = Path(str(line["clip"])).name
+            if name not in names:
+                names.append(name)
+    for name in names:
+        print(name)
+    return 0
+
+
 def fail(title: str, problems: list[str]) -> int:
     print(f"{title}:", file=sys.stderr)
     for p in problems:
@@ -217,9 +236,13 @@ def main(argv=None) -> int:
     r.add_argument("--id", default="", help="script id (default: next approved script)")
     r.add_argument("--tts", default="", choices=["", "piper", "dummy"], help="voice engine")
     r.add_argument("--allow-draft", action="store_true", help="render even if not approved (testing)")
+    c = sub.add_parser("clips", help="list the footage files the next script needs")
+    c.add_argument("--id", default="", help="script id (default: next approved script)")
+    c.add_argument("--allow-draft", action="store_true")
     args = parser.parse_args(argv)
     cfg = load_config()
-    return cmd_validate(args, cfg) if args.command == "validate" else cmd_render(args, cfg)
+    commands = {"validate": cmd_validate, "render": cmd_render, "clips": cmd_clips}
+    return commands[args.command](args, cfg)
 
 
 if __name__ == "__main__":
