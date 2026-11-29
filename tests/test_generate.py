@@ -144,6 +144,28 @@ class DraftTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             generate.extract_shorts('{"other": 1}')
 
+    def test_read_reply_plain_gzip_and_stream(self):
+        import gzip
+        plain = json.dumps({"choices": [{"message": {"content": "hello"}}]}).encode()
+        self.assertEqual(generate.read_reply(plain), "hello")
+        self.assertEqual(generate.read_reply(gzip.compress(plain)), "hello")
+        stream = (
+            'data: {"choices": [{"delta": {"content": "hel"}}]}\n\n'
+            'data: {"choices": [{"delta": {"content": "lo"}}]}\n\n'
+            "data: [DONE]\n"
+        ).encode()
+        self.assertEqual(generate.read_reply(stream), "hello")
+
+    def test_read_reply_shows_what_the_server_sent(self):
+        with self.assertRaises(ValueError) as caught:
+            generate.read_reply(b"<!DOCTYPE html><html>Sign in</html>", "status 200")
+        self.assertIn("Sign in", str(caught.exception))
+        self.assertIn("status 200", str(caught.exception))
+        with self.assertRaises(ValueError):
+            generate.read_reply(b"")
+        with self.assertRaises(ValueError):
+            generate.read_reply(b'{"error": "nope"}')
+
     def test_next_number(self):
         self.assertEqual(generate.next_number([]), 1)
         self.assertEqual(generate.next_number(["001-a.json", "003-b.json", "notes.json"]), 4)
