@@ -25,6 +25,8 @@ import re
 import subprocess
 import sys
 import tempfile
+import urllib.error
+import urllib.request
 from pathlib import Path
 
 from . import script
@@ -37,6 +39,8 @@ DONE = ROOT / "content" / "done"
 
 ENDPOINT = "https://models.github.ai/inference/chat/completions"
 DEFAULT_MODELS = "openai/gpt-4.1-mini,openai/gpt-4o-mini,openai/gpt-4.1-nano"
+GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+DEFAULT_GEMINI_MODELS = "gemini-flash-latest,gemini-2.5-flash,gemini-flash-lite-latest,gemini-2.5-flash-lite"
 CHUNK_CHARS = 12000          # keeps each request inside the free tier's input limit
 WORDS_PER_SECOND = 2.7
 
@@ -273,6 +277,45 @@ def call_model(messages: list[dict], token: str, models: list[str]) -> tuple[str
     raise RuntimeError("no model answered. " + " | ".join(errors))
 
 
+def gemini_text(data: dict) -> str:
+    """Pull the answer text out of a Gemini API response."""
+    try:
+        parts = data["candidates"][0]["content"]["parts"]
+    except (KeyError, IndexError, TypeError):
+        raise ValueError(f"reply has no text: {json.dumps(data)[:300]}") from None
+    text = "".join(str(p.get("text", "")) for p in parts if isinstance(p, dict))
+    if not text.strip():
+        raise ValueError(f"reply text is empty: {json.dumps(data)[:300]}")
+    return text
+
+
+def call_gemini(messages: list[dict], key: str, models: list[str]) -> tuple[str, str]:
+    """Ask Google's Gemini API (free tier). The key is sent in a header, never in the URL."""
+    payload = json.dumps({
+        "systemInstruction": {"parts": [{"text": messages[0]["content"]}]},
+        "contents": [{"role": "user", "parts": [{"text": messages[1]["content"]}]}],
+        "generationConfig": {
+            "temperature": 0.8,
+            "maxOutputTokens": 8000,
+            "responseMimeType": "application/json",
+        },
+    }).encode("utf-8")
+    errors = []
+    for model in models:
+        request = urllib.request.Request(
+            GEMINI_URL.format(model=model), data=payload, method="POST",
+            headers={"x-goog-api-key": key, "Content-Type": "application/json"},
+        )
+        try:
+            with urllib.request.urlopen(request, timeout=120) as response:
+                return gemini_text(json.load(response)), model
+        except urllib.error.HTTPError as exc:
+            errors.append(f"{model}: HTTP {exc.code} {exc.read().decode('utf-8', 'replace')[:300]}")
+        except (urllib.error.URLError, ValueError) as exc:
+            errors.append(f"{model}: {exc}")
+    raise RuntimeError("no Gemini model answered. " + " | ".join(errors))
+
+
 def read_reply(raw: bytes, info: str = "") -> str:
     """Get the model's text out of a response body.
 
@@ -341,11 +384,18 @@ def main(argv=None) -> int:
         print(f"Queue already holds {waiting} script(s). Nothing to write.")
         return 0
 
-    token = os.environ.get("GITHUB_TOKEN", "").strip()
     source_url = os.environ.get("SOURCE_URL", "").strip()
-    models = [m.strip() for m in os.environ.get("MODELS", DEFAULT_MODELS).split(",") if m.strip()]
+    gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if gemini_key:
+        # Preferred: Google's Gemini API, free tier.
+        token, ask = gemini_key, call_gemini
+        model_list = os.environ.get("GEMINI_MODELS", "").strip() or DEFAULT_GEMINI_MODELS
+    else:
+        token, ask = os.environ.get("GITHUB_TOKEN", "").strip(), call_model
+        model_list = os.environ.get("MODELS", "").strip() or DEFAULT_MODELS
+    models = [m.strip() for m in model_list.split(",") if m.strip()]
     if not token:
-        raise SystemExit("GITHUB_TOKEN is not set.")
+        raise SystemExit("Neither GEMINI_API_KEY nor GITHUB_TOKEN is set.")
     if not source_url.startswith("http"):
         raise SystemExit("SOURCE_URL is not set (a link to the channel or the full video).")
 
@@ -380,7 +430,7 @@ def main(argv=None) -> int:
             f"Transcript:\n{format_blocks(chunk)}"
         )
         try:
-            content, model = call_model(
+            content, model = ask(
                 [{"role": "system", "content": SYSTEM_PROMPT}, {"role": "user", "content": user}],
                 token, models,
             )
