@@ -22,9 +22,9 @@ import math
 import os
 import random
 import re
+import subprocess
 import sys
-import urllib.error
-import urllib.request
+import tempfile
 from pathlib import Path
 
 from . import script
@@ -216,34 +216,60 @@ def describe(s: dict, folder: str = "drafts") -> str:
 
 # ---------- Model call (network) ----------
 
+# Header sets to try, in order. The first is exactly what GitHub's own Actions example
+# sends; the second adds the headers from the REST documentation.
+HEADER_SETS = (
+    ("minimal", []),
+    ("rest", ["Accept: application/vnd.github+json", "X-GitHub-Api-Version: 2022-11-28"]),
+)
+
+
+def post_with_curl(payload: dict, token: str, extra_headers: list[str]) -> tuple[int, str, bytes]:
+    """POST JSON with curl, the client GitHub documents for this endpoint.
+
+    Returns (status code, content type, body). The token is passed in a temporary file,
+    not on the command line.
+    """
+    with tempfile.TemporaryDirectory() as tmp:
+        folder = Path(tmp)
+        (folder / "body.json").write_text(json.dumps(payload), encoding="utf-8")
+        headers = [f"Authorization: Bearer {token}", "Content-Type: application/json"] + extra_headers
+        (folder / "headers.txt").write_text("\n".join(headers) + "\n", encoding="utf-8")
+        result = subprocess.run(
+            ["curl", "-sS", "--max-time", "120", "-X", "POST", ENDPOINT,
+             "-H", f"@{folder / 'headers.txt'}",
+             "--data-binary", f"@{folder / 'body.json'}",
+             "-o", str(folder / "reply.bin"),
+             "-w", "%{http_code} %{content_type}"],
+            capture_output=True, text=True,
+        )
+        if result.returncode != 0:
+            raise RuntimeError(f"curl failed: {result.stderr.strip()[:300]}")
+        code, _, content_type = result.stdout.strip().partition(" ")
+        reply = folder / "reply.bin"
+        return int(code or 0), content_type, reply.read_bytes() if reply.exists() else b""
+
+
 def call_model(messages: list[dict], token: str, models: list[str]) -> tuple[str, str]:
     errors = []
     for model in models:
-        body = json.dumps({
+        payload = {
             "model": model,
             "messages": messages,
             "temperature": 0.8,
             "max_tokens": 3500,
             "response_format": {"type": "json_object"},
-        }).encode("utf-8")
-        request = urllib.request.Request(ENDPOINT, data=body, method="POST", headers={
-            "Authorization": f"Bearer {token}",
-            "Content-Type": "application/json",
-            "Accept": "application/vnd.github+json",
-            "X-GitHub-Api-Version": "2022-11-28",
-            "User-Agent": "gta6-shorts",
-        })
-        try:
-            with urllib.request.urlopen(request, timeout=120) as response:
-                raw = response.read()
-                info = (f"status {response.status}, url {response.geturl()}, "
-                        f"type {response.headers.get('Content-Type')}, "
-                        f"encoding {response.headers.get('Content-Encoding')}")
-            return read_reply(raw, info), model
-        except urllib.error.HTTPError as exc:
-            errors.append(f"{model}: HTTP {exc.code} {exc.read().decode('utf-8', 'replace')[:300]}")
-        except (urllib.error.URLError, KeyError, IndexError, TypeError, ValueError) as exc:
-            errors.append(f"{model}: {exc}")
+        }
+        for name, extra in HEADER_SETS:
+            try:
+                code, content_type, raw = post_with_curl(payload, token, extra)
+                info = f"status {code}, type {content_type}, headers {name}"
+                if code >= 400:
+                    raise ValueError(f"HTTP error ({info}); body starts: "
+                                     f"{raw.decode('utf-8', 'replace')[:300]!r}")
+                return read_reply(raw, info), model
+            except (RuntimeError, ValueError, OSError) as exc:
+                errors.append(f"{model}: {exc}")
     raise RuntimeError("no model answered. " + " | ".join(errors))
 
 
