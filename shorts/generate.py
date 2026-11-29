@@ -307,12 +307,14 @@ def call_gemini(messages: list[dict], key: str, models: list[str]) -> tuple[str,
             headers={"x-goog-api-key": key, "Content-Type": "application/json"},
         )
         try:
-            with urllib.request.urlopen(request, timeout=120) as response:
+            with urllib.request.urlopen(request, timeout=300) as response:
                 return gemini_text(json.load(response)), model
         except urllib.error.HTTPError as exc:
             errors.append(f"{model}: HTTP {exc.code} {exc.read().decode('utf-8', 'replace')[:300]}")
-        except (urllib.error.URLError, ValueError) as exc:
-            errors.append(f"{model}: {exc}")
+        except (ValueError, OSError) as exc:
+            # OSError covers network errors and timeouts, so a slow answer moves on to the
+            # next model instead of stopping the whole run.
+            errors.append(f"{model}: {type(exc).__name__}: {exc}")
     raise RuntimeError("no Gemini model answered. " + " | ".join(errors))
 
 
@@ -435,7 +437,7 @@ def main(argv=None) -> int:
                 token, models,
             )
             suggestions = extract_shorts(content)
-        except (RuntimeError, ValueError) as exc:
+        except (RuntimeError, ValueError, OSError) as exc:
             rejected.append(f"request for {clip} failed: {exc}")
             continue
 
