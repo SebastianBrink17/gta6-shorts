@@ -16,6 +16,7 @@ Environment:
 from __future__ import annotations
 
 import argparse
+import gzip
 import json
 import math
 import os
@@ -229,16 +230,59 @@ def call_model(messages: list[dict], token: str, models: list[str]) -> tuple[str
             "Authorization": f"Bearer {token}",
             "Content-Type": "application/json",
             "Accept": "application/vnd.github+json",
+            "X-GitHub-Api-Version": "2022-11-28",
+            "User-Agent": "gta6-shorts",
         })
         try:
             with urllib.request.urlopen(request, timeout=120) as response:
-                data = json.load(response)
-            return data["choices"][0]["message"]["content"], model
+                raw = response.read()
+                info = (f"status {response.status}, url {response.geturl()}, "
+                        f"type {response.headers.get('Content-Type')}, "
+                        f"encoding {response.headers.get('Content-Encoding')}")
+            return read_reply(raw, info), model
         except urllib.error.HTTPError as exc:
             errors.append(f"{model}: HTTP {exc.code} {exc.read().decode('utf-8', 'replace')[:300]}")
         except (urllib.error.URLError, KeyError, IndexError, TypeError, ValueError) as exc:
             errors.append(f"{model}: {exc}")
     raise RuntimeError("no model answered. " + " | ".join(errors))
+
+
+def read_reply(raw: bytes, info: str = "") -> str:
+    """Get the model's text out of a response body.
+
+    Handles a plain JSON answer, a gzip-compressed one, and a streamed one ("data: ..."
+    lines). Anything else raises ValueError with the start of the body, so the log shows
+    what the server actually sent.
+    """
+    if raw[:2] == b"\x1f\x8b":
+        raw = gzip.decompress(raw)
+    text = raw.decode("utf-8", "replace").strip()
+
+    if text.startswith("data:"):
+        parts = []
+        for line in text.splitlines():
+            payload = line[len("data:"):].strip() if line.startswith("data:") else ""
+            if not payload or payload == "[DONE]":
+                continue
+            try:
+                choice = json.loads(payload)["choices"][0]
+            except (ValueError, KeyError, IndexError, TypeError):
+                continue
+            piece = (choice.get("delta") or choice.get("message") or {}).get("content")
+            if piece:
+                parts.append(piece)
+        if parts:
+            return "".join(parts)
+        raise ValueError(f"streamed reply had no text ({info}); body starts: {text[:300]!r}")
+
+    try:
+        data = json.loads(text)
+    except ValueError:
+        raise ValueError(f"reply is not JSON ({info}); body starts: {text[:300]!r}") from None
+    try:
+        return data["choices"][0]["message"]["content"]
+    except (KeyError, IndexError, TypeError):
+        raise ValueError(f"reply has no message ({info}); body starts: {text[:300]!r}") from None
 
 
 # ---------- Entry point ----------
