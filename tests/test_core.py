@@ -70,6 +70,27 @@ class ScriptTests(unittest.TestCase):
         s["lines"][0]["text"] = " ".join(["word"] * 20)
         self.assertTrue(any("hook" in p for p in script.validate(s, CFG)))
 
+    def test_scene_script_passes(self):
+        s = good_script()
+        s["lines"] = [
+            {"text": "Watch how Jason and Lucia first met."},
+            {"scene": 20, "clip": "part1.mp4", "start": 13},
+            {"text": "Would you have trusted her?"},
+        ]
+        self.assertEqual(script.validate(s, CFG), [])
+
+    def test_scene_needs_clip_and_sane_length(self):
+        s = good_script()
+        s["lines"] = [{"text": "A short hook."}, {"scene": 20}]
+        self.assertTrue(any("clip" in p for p in script.validate(s, CFG)))
+        s["lines"] = [{"text": "A short hook."}, {"scene": 500, "clip": "part1.mp4"}]
+        self.assertTrue(any("scene must be" in p for p in script.validate(s, CFG)))
+
+    def test_line_needs_text_or_scene(self):
+        s = good_script()
+        s["lines"][2] = {"clip": "part1.mp4"}
+        self.assertTrue(any("text or scene" in p for p in script.validate(s, CFG)))
+
     def test_example_in_queue_is_valid(self):
         for path in (ROOT / "content" / "queue").glob("*.json"):
             self.assertEqual(script.validate(script.load(path), CFG, allow_draft=True), [], path.name)
@@ -122,6 +143,39 @@ class AudioTests(unittest.TestCase):
         counts = render.frame_counts([t[0] for t in timings], total, 30)
         self.assertEqual(sum(counts), round(total * 30))
         self.assertTrue(all(c > 0 for c in counts))
+
+    def test_track_with_scene_silence(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            a, b = tmp / "a.wav", tmp / "b.wav"
+            tts.synth("dummy", "one two three four", a, CFG)
+            tts.synth("dummy", "five six seven eight", b, CFG)
+            timings, total = tts.build_track([a, 10, b], tmp / "all.wav", 0.2)
+
+        self.assertEqual(len(timings), 3)
+        self.assertAlmostEqual(timings[1][1] - timings[1][0], 10.0, places=3)
+        self.assertAlmostEqual(timings[2][0], timings[1][1], places=3)
+        self.assertAlmostEqual(total, timings[2][1] + 0.2, places=3)
+
+    def test_track_of_only_scenes(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            timings, total = tts.build_track([5, 7.5], Path(tmp) / "all.wav", 0.2)
+        self.assertAlmostEqual(total, 12.5, places=3)
+
+    def test_game_track_is_exact_length(self):
+        import wave
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            src = tmp / "src.wav"
+            with wave.open(str(src), "wb") as w:
+                w.setnchannels(2)
+                w.setsampwidth(2)
+                w.setframerate(render.GAME_RATE)
+                w.writeframes(b"\x01\x00\x01\x00" * 1000)
+            out = tmp / "game.wav"
+            render.build_game_track([(src, 1600), (None, 800), (src, 500)], out)
+            with wave.open(str(out), "rb") as w:
+                self.assertEqual(w.getnframes(), 2900)
 
     def test_unknown_engine(self):
         with self.assertRaises(ValueError):
