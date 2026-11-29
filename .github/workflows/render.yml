@@ -65,12 +65,22 @@ jobs:
             [ -s "voices/$f" ] || curl -L --fail -o "voices/$f" "$VOICE_URL/$f"
           done
 
-      - name: Download footage from the "clips" release (optional)
+      # Only the footage the next script uses is downloaded, so the library can hold many
+      # large videos without filling the runner's disk.
+      - name: Download the footage this video needs
         env:
           GH_TOKEN: ${{ github.token }}
+          SCRIPT_ID: ${{ inputs.script_id }}
         run: |
           mkdir -p assets/clips
-          gh release download clips --dir assets/clips --clobber || echo "No 'clips' release found, continuing without it."
+          python -m shorts.pipeline clips --id "$SCRIPT_ID" > needed.txt
+          while IFS= read -r name; do
+            [ -n "$name" ] || continue
+            echo "Downloading $name"
+            gh release download clips --pattern "$name" --dir assets/clips --clobber \
+              || echo "Could not download $name from the 'clips' release."
+          done < needed.txt
+          rm -f needed.txt
 
       - name: Render
         id: render
