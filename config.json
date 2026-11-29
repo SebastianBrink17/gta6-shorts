@@ -1,0 +1,36 @@
+{
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "background": "0x14121f",
+    "crf": 20
+  },
+  "tts": {
+    "engine": "piper",
+    "model": "voices/en_US-ljspeech-high.onnx",
+    "length_scale": 0.9,
+    "gap_seconds": 0.18
+  },
+  "subtitles": {
+    "font": "DejaVu Sans",
+    "size": 84,
+    "max_words": 3,
+    "max_chars": 16,
+    "margin_bottom": 560,
+    "uppercase": true
+  },
+  "audio": {
+    "music_volume": 0.12
+  },
+  "limits": {
+    "min_lines": 3,
+    "max_lines": 14,
+    "min_words": 40,
+    "max_words": 170,
+    "max_hook_words": 14,
+    "min_seconds": 15,
+    "max_seconds": 60,
+    "max_file_mb": 256
+  }
+}

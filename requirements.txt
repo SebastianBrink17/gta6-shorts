@@ -1,0 +1,2 @@
+# Only needed for real narration. Tests and the "dummy" voice need nothing but Python + FFmpeg.
+piper-tts==1.2.0

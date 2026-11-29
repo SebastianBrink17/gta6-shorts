@@ -1,0 +1,101 @@
+name: Render short
+
+# Stage 1-2: started by hand only. Renders ONE video and puts it up for review.
+# It does not upload to YouTube or TikTok.
+on:
+  workflow_dispatch:
+    inputs:
+      script_id:
+        description: "Script id (leave empty for the next approved script in content/queue)"
+        required: false
+        default: ""
+      tts:
+        description: "Voice engine (dummy = silent test render)"
+        type: choice
+        options: [piper, dummy]
+        default: piper
+  # Stage 4 (enable only after testing):
+  # schedule:
+  #   - cron: "0 15 * * *"
+
+permissions:
+  contents: write
+
+concurrency: render
+
+env:
+  VOICE: en_US-ljspeech-high
+  VOICE_URL: https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/ljspeech/high
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install FFmpeg and font
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
+
+      - name: Run tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Install voice engine
+        if: inputs.tts != 'dummy'
+        run: pip install -r requirements.txt
+
+      - name: Cache voice model
+        if: inputs.tts != 'dummy'
+        uses: actions/cache@v4
+        with:
+          path: voices
+          key: piper-${{ env.VOICE }}
+
+      - name: Download voice model
+        if: inputs.tts != 'dummy'
+        run: |
+          mkdir -p voices
+          for f in "$VOICE.onnx" "$VOICE.onnx.json"; do
+            [ -s "voices/$f" ] || curl -L --fail -o "voices/$f" "$VOICE_URL/$f"
+          done
+
+      - name: Download footage from the "clips" release (optional)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p assets/clips
+          gh release download clips --dir assets/clips --clobber || echo "No 'clips' release found, continuing without it."
+
+      - name: Render
+        id: render
+        env:
+          SCRIPT_ID: ${{ inputs.script_id }}
+          TTS: ${{ inputs.tts }}
+        run: python -m shorts.pipeline render --id "$SCRIPT_ID" --tts "${TTS:-piper}"
+
+      - name: Put video up for review (pre-release, not published anywhere)
+        if: steps.render.outputs.id != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ID: ${{ steps.render.outputs.id }}
+        run: |
+          # Replace an earlier review of the same script, if there is one.
+          gh release delete "short-$ID" --yes --cleanup-tag || true
+          gh release create "short-$ID" "out/$ID.mp4" --prerelease \
+            --title "REVIEW: $ID" --notes-file "out/$ID.md"
+
+      - name: Save state (dashboard data, finished script)
+        if: steps.render.outputs.id != ''
+        env:
+          ID: ${{ steps.render.outputs.id }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A content docs/data
+          git diff --cached --quiet || git commit -m "Rendered $ID"
+          git push
