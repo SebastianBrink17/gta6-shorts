@@ -1,5 +1,18 @@
 {
-  "updated": null,
-  "videos": [],
+  "updated": "2026-11-29T21:00:00+00:00",
+  "videos": [
+    {
+      "id": "002-lucia-went-back",
+      "title": "Why Lucia Went Back (GTA 6)",
+      "created": "2026-11-29T21:00:00+00:00",
+      "status": "rendered",
+      "duration": 48,
+      "voice": "piper",
+      "youtube_id": null,
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    }
+  ],
   "channel_history": []
 }
