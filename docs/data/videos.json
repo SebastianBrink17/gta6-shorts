@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T21:00:00+00:00",
+  "updated": "2026-11-29T21:08:12+00:00",
   "videos": [
     {
       "id": "002-lucia-went-back",
@@ -14,5 +14,20 @@
       "comments": 0
     }
   ],
-  "channel_history": []
+  "channel_history": [
+    {
+      "date": "2026-11-29",
+      "subscribers": 7,
+      "views": 9457,
+      "videos": 125
+    }
+  ],
+  "daily_report": {
+    "date": "2026-11-29",
+    "lines": [
+      "Channel: 7 subscribers, 9457 total views",
+      "Shorts: 1 created, 0 published",
+      "Rendered but not found on YouTube yet: Why Lucia Went Back (GTA 6)"
+    ]
+  }
 }
