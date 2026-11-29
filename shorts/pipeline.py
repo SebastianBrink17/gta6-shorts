@@ -97,6 +97,7 @@ def cmd_render(args, cfg) -> int:
         return fail(f"Script {path.name} failed validation", problems)
 
     sid = s["id"]
+    lines = s["lines"]
     engine = args.tts or cfg["tts"]["engine"]
     fps = cfg["video"]["fps"]
     lim = cfg["limits"]
@@ -104,7 +105,7 @@ def cmd_render(args, cfg) -> int:
 
     # Resolve clips and music before doing any heavy work.
     clips = []
-    for i, line in enumerate(s["lines"]):
+    for i, line in enumerate(lines):
         clip = None
         if line.get("clip"):
             clip = CLIPS / Path(str(line["clip"])).name
@@ -122,38 +123,62 @@ def cmd_render(args, cfg) -> int:
         shutil.rmtree(work)
     work.mkdir(parents=True)
 
-    print(f"[1/5] Narration ({engine})")
-    wavs = []
-    for i, line in enumerate(s["lines"]):
-        wav = work / f"line_{i:03d}.wav"
-        tts.synth(engine, str(line["text"]).strip(), wav, cfg)
-        wavs.append(wav)
-    timings, total = tts.concat_wavs(wavs, work / "narration.wav", cfg["tts"]["gap_seconds"])
+    print(f"[1/6] Narration ({engine})")
+    items = []
+    for i, line in enumerate(lines):
+        if script.is_scene(line):
+            items.append(float(line["scene"]))  # silence in the voice track, game sound plays
+        else:
+            wav = work / f"line_{i:03d}.wav"
+            tts.synth(engine, str(line["text"]).strip(), wav, cfg)
+            items.append(wav)
+    timings, total = tts.build_track(items, work / "narration.wav", cfg["tts"]["gap_seconds"])
     if not lim["min_seconds"] <= total <= lim["max_seconds"]:
-        return fail("Wrong length", [f"narration is {total:.1f}s, expected "
+        return fail("Wrong length", [f"video would be {total:.1f}s, expected "
                                      f"{lim['min_seconds']}-{lim['max_seconds']}s"])
 
-    print("[2/5] Subtitles")
+    print("[2/6] Subtitles")
     events = []
-    for line, (start, end) in zip(s["lines"], timings):
-        events += subtitles.chunk_timings(str(line["text"]), start, end, sub["max_words"], sub["max_chars"])
+    for line, (start, end) in zip(lines, timings):
+        if not script.is_scene(line):
+            events += subtitles.chunk_timings(str(line["text"]), start, end,
+                                              sub["max_words"], sub["max_chars"])
     (work / "subs.ass").write_text(subtitles.build_ass(events, cfg), encoding="utf-8")
 
-    print("[3/5] Video segments")
+    print("[3/6] Video segments")
     counts = render.frame_counts([t[0] for t in timings], total, fps)
     names = []
-    for i, (line, clip, frames) in enumerate(zip(s["lines"], clips, counts)):
+    for i, (line, clip, frames) in enumerate(zip(lines, clips, counts)):
         name = f"seg_{i:03d}.mp4"
         render.make_segment(work / name, frames, cfg, clip=clip,
                             start=float(line.get("start", 0)), focus=float(line.get("focus", 0.5)))
         names.append(name)
 
-    print("[4/5] Final render")
-    out_path = OUT / f"{sid}.mp4"
-    render.render_final(work, names, total, out_path, cfg, music=music)
+    print("[4/6] Game sound")
+    game_volume = float(cfg["audio"].get("game_volume", 0.25))
+    clip_has_audio: dict = {}
+    parts = []
+    for i, (line, clip, frames) in enumerate(zip(lines, clips, counts)):
+        samples = int(round(frames * render.GAME_RATE / fps))
+        wav = None
+        if clip is not None:
+            if clip not in clip_has_audio:
+                clip_has_audio[clip] = render.has_audio(clip)
+            if clip_has_audio[clip]:
+                wav = work / f"game_{i:03d}.wav"
+                volume = 1.0 if script.is_scene(line) else game_volume
+                render.extract_audio(wav, frames / fps, clip, float(line.get("start", 0)), volume)
+        parts.append((wav, samples))
+    use_game = any(wav is not None for wav, _ in parts)
+    if use_game:
+        render.build_game_track(parts, work / "game.wav")
 
-    print("[5/5] Quality check")
-    problems, info = qc.check_video(out_path, cfg, check_loudness=(engine != "dummy"))
+    print("[5/6] Final render")
+    out_path = OUT / f"{sid}.mp4"
+    render.render_final(work, names, total, out_path, cfg, music=music, game_audio=use_game)
+
+    print("[6/6] Quality check")
+    problems, info = qc.check_video(out_path, cfg, check_loudness=(engine != "dummy" or use_game))
     if problems:
         return fail("Quality check failed, nothing was released", problems)
 
@@ -162,7 +187,8 @@ def cmd_render(args, cfg) -> int:
         f"# {s['title']}", "", s["description"], "",
         f"Tags: {', '.join(s.get('tags', []))}",
         f"Duration: {info['duration']}s, size: {info['size_mb']} MB, voice: {engine}",
-        f"Footage: {sum(c is not None for c in clips)} of {len(clips)} lines use a clip",
+        f"Footage: {sum(c is not None for c in clips)} of {len(clips)} lines use a clip, "
+        f"game sound: {'yes' if use_game else 'no'}",
         "", "Sources:", *[f"- {src}" for src in s["sources"]], "",
         "Quality check passed. NOT published. Review the video before uploading.",
     ]
