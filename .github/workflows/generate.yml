@@ -34,6 +34,7 @@ jobs:
 
       - name: Write scripts
         env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SOURCE_URL: "https://www.youtube.com/@LosSantosLegends-GTA"
           MODELS: "openai/gpt-4.1-mini,openai/gpt-4o-mini,openai/gpt-4.1-nano"
