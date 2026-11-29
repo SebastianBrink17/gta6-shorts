@@ -1,0 +1,58 @@
+name: Daily short
+
+# Every morning: if the queue is empty, a free AI model (GitHub Models) writes new scripts
+# from the transcripts in content/transcripts. Then one video is rendered and uploaded to
+# YouTube as PRIVATE, scheduled to go public tomorrow at 06:00 Danish time.
+# Delete the video in YouTube Studio before then if you do not want it published.
+on:
+  schedule:
+    - cron: "30 4 * * *" # 05:30 Danish winter time, 06:30 summer time
+  workflow_dispatch:
+    inputs:
+      count:
+        description: "How many scripts to write (1-10)"
+        required: false
+        default: "3"
+
+permissions:
+  contents: write
+  models: read
+  actions: write
+
+concurrency: generate
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Write scripts
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SOURCE_URL: "https://www.youtube.com/@LosSantosLegends-GTA"
+          MODELS: "openai/gpt-4.1-mini,openai/gpt-4o-mini,openai/gpt-4.1-nano"
+          COUNT: ${{ inputs.count }}
+          MIN_QUEUE: ${{ github.event_name == 'schedule' && '1' || '0' }}
+        run: python -m shorts.generate --count "${COUNT:-3}" --auto-approve --min-queue "$MIN_QUEUE"
+
+      - name: Save scripts
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/queue || true
+          git diff --cached --quiet || git commit -m "New scripts"
+          git pull --rebase
+          git push
+
+      - name: Start rendering and uploading the next video
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run render.yml -f tts=piper -f upload=true

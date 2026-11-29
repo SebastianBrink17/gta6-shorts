@@ -1,12 +1,12 @@
 name: Render short
 
-# Stage 1-2: started by hand only. Renders ONE video and puts it up for review.
-# It does not upload to YouTube or TikTok.
+# Renders ONE video from content/queue. With upload switched on, the video is also sent to
+# YouTube as a private video scheduled for tomorrow 06:00 Danish time.
 on:
   workflow_dispatch:
     inputs:
       script_id:
-        description: "Script id (leave empty for the next approved script in content/queue)"
+        description: "Script id (leave empty for the next script in content/queue)"
         required: false
         default: ""
       tts:
@@ -14,9 +14,10 @@ on:
         type: choice
         options: [piper, dummy]
         default: piper
-  # Stage 4 (enable only after testing):
-  # schedule:
-  #   - cron: "0 15 * * *"
+      upload:
+        description: "Upload to YouTube as private, scheduled for tomorrow 06:00"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -78,19 +79,29 @@ jobs:
           TTS: ${{ inputs.tts }}
         run: python -m shorts.pipeline render --id "$SCRIPT_ID" --tts "${TTS:-piper}"
 
-      - name: Put video up for review (pre-release, not published anywhere)
-        if: steps.render.outputs.id != ''
+      - name: Upload to YouTube (private, scheduled)
+        if: steps.render.outputs.id != '' && inputs.upload
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          ID: ${{ steps.render.outputs.id }}
+        run: python -m shorts.upload --id "$ID"
+
+      # The next two steps also run if the YouTube upload failed, so the finished video is
+      # still saved and can be uploaded by hand.
+      - name: Save the video file under Releases
+        if: (success() || failure()) && steps.render.outputs.id != ''
         env:
           GH_TOKEN: ${{ github.token }}
           ID: ${{ steps.render.outputs.id }}
         run: |
-          # Replace an earlier review of the same script, if there is one.
           gh release delete "short-$ID" --yes --cleanup-tag || true
           gh release create "short-$ID" "out/$ID.mp4" --prerelease \
             --title "REVIEW: $ID" --notes-file "out/$ID.md"
 
       - name: Save state (dashboard data, finished script)
-        if: steps.render.outputs.id != ''
+        if: (success() || failure()) && steps.render.outputs.id != ''
         env:
           ID: ${{ steps.render.outputs.id }}
         run: |
@@ -98,4 +109,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A content docs/data
           git diff --cached --quiet || git commit -m "Rendered $ID"
+          git pull --rebase
           git push
