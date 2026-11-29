@@ -32,6 +32,9 @@
   .pill { font-size:.75rem; padding:2px 8px; border-radius:99px; background:var(--line); }
   .pill.published { background:#1f5c3a; }
   .empty { color:var(--dim); padding:8px 0; }
+  ul.report { margin:0; padding-left:20px; }
+  ul.report li { margin:4px 0; }
+  a { color:var(--accent2); }
 </style>
 </head>
 <body>
@@ -40,6 +43,8 @@
   <div class="sub" id="updated">Loading…</div>
 
   <div class="cards" id="cards"></div>
+
+  <section><h2 id="report-title">Daily report</h2><div id="report"></div></section>
 
   <div class="grid2">
     <section><h2>Videos created – last 14 days</h2><div class="bars" id="daily"></div></section>
@@ -81,7 +86,14 @@ function table(target, videos, emptyText) {
   videos.forEach(v => {
     const r = el("tr"), status = el("td");
     status.append(el("span", "pill " + (v.status || ""), v.status || "?"));
-    r.append(el("td", "", v.title || v.id), status, el("td", "", (v.created || "").slice(0, 10)),
+    const title = el("td");
+    if (v.youtube_id) {
+      const a = el("a", "", v.title || v.id);
+      a.href = "https://www.youtube.com/shorts/" + encodeURIComponent(v.youtube_id);
+      a.target = "_blank"; a.rel = "noopener";
+      title.append(a);
+    } else { title.textContent = v.title || v.id; }
+    r.append(title, status, el("td", "", (v.created || "").slice(0, 10)),
              el("td", "num", fmt(v.views)), el("td", "num", fmt(v.likes)), el("td", "num", fmt(v.comments)));
     t.append(r);
   });
@@ -105,6 +117,16 @@ function show(data) {
     card("Comments", fmt(sum("comments"))),
     card("Subscribers gained", gained === null ? "–" : (gained >= 0 ? "+" : "") + fmt(gained))
   );
+
+  const report = data.daily_report, reportBox = document.getElementById("report");
+  if (report && report.lines && report.lines.length) {
+    document.getElementById("report-title").textContent = "Daily report – " + report.date;
+    const list = el("ul", "report");
+    report.lines.forEach(line => list.append(el("li", "", line)));
+    reportBox.replaceChildren(list);
+  } else {
+    reportBox.replaceChildren(el("div", "empty", "No report yet. It appears after the first run of the Daily statistics workflow."));
+  }
 
   const perDay = {};
   videos.forEach(v => { const k = (v.created || "").slice(0, 10); perDay[k] = (perDay[k] || 0) + 1; });

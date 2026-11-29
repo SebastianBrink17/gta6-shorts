@@ -73,6 +73,11 @@ One JSON file per video in `content/queue/`. Example: `content/queue/001-leonida
 - `clip`, `start`, `focus` (optional, per line): which footage file to show, where in the file
   to start (seconds), and where to crop horizontally (0 = left, 0.5 = centre, 1 = right).
   A line without `clip` gets a plain dark background, which is only good enough for testing.
+- Game sound: when a line has a `clip`, the clip's own sound plays quietly under the voice
+  (25 % volume; change with `"game_volume"` under `"audio"` in `config.json`).
+- Scene lines: `{ "scene": 12, "clip": "file.mp4", "start": 95 }` plays 12 seconds of the
+  clip with its original sound at full volume, with no voice and no subtitles. Use it for
+  dialogue and moments that speak for themselves. Maximum 40 seconds per scene.
 - `music`: `null`, or `{ "file": "track.mp3", "license": "link or text proving permission" }`.
 
 ## Adding your gameplay footage
@@ -81,6 +86,16 @@ Use only footage you recorded yourself. Cut short clips (10-60 seconds each, 108
 and upload them as files to a GitHub release with the tag **`clips`**
 (*Releases → Draft a new release → tag: clips → attach files*). Each file can be up to 2 GB.
 The workflow downloads them before rendering. Refer to them by file name in the script.
+
+## Statistics and the daily report
+
+The *Daily statistics* workflow runs every morning (and can be started by hand). It reads
+public numbers from YouTube with a read-only API key stored as the GitHub secret
+`YT_API_KEY`, and updates the dashboard.
+
+A rendered short counts as published when a video **with the same title** appears on the
+channel, so upload the short with the title from its review release. If you change the
+title on YouTube, set `youtube_id` for that video by hand in `docs/data/videos.json`.
 
 ## Running on your own PC (optional)
 
