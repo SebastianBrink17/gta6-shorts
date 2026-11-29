@@ -39,9 +39,16 @@ DEFAULT_MODELS = "openai/gpt-4.1-mini,openai/gpt-4o-mini,openai/gpt-4.1-nano"
 CHUNK_CHARS = 12000          # keeps each request inside the free tier's input limit
 WORDS_PER_SECOND = 2.7
 
-TIME_RE = re.compile(r"^\d{1,2}(?:[.:]\d{2}){1,2}$")
-_UNIT = r"(?:sekund|sekunder|minut|minutter|time|timer|second|seconds|minute|minutes|hour|hours)"
-SPOKEN_RE = re.compile(rf"^\d+\s+{_UNIT}(?:\s*(?:,|og|and)?\s*\d+\s+{_UNIT})*$", re.IGNORECASE)
+# Longer unit names come first so "sekunder" is not read as "sekund" + "er".
+_UNIT = r"(?:sekunder|sekund|minutter|minut|timer|time|seconds|second|minutes|minute|hours|hour)"
+# Parts of a spoken duration are separated by a comma, "og"/"and" or a space. Requiring a
+# separator keeps a caption like "2 minutes. Where are you?" from being swallowed when it
+# is glued directly after "10 sekunder".
+_SPOKEN = rf"\d+\s+{_UNIT}(?:(?:\s*,\s*|\s+og\s+|\s+and\s+|\s+)\d+\s+{_UNIT})*"
+SPOKEN_RE = re.compile(rf"^{_SPOKEN}$")
+# A time stamp at the start of a line, optionally glued to the spoken duration and the text,
+# which is how YouTube's transcript often pastes: "0.130 sekunderOkay."
+STAMP_RE = re.compile(rf"^(\d{{1,2}}[.:]\d{{2}}(?:[.:]\d{{2}})?)\s*(?:{_SPOKEN})?\s*(.*)$")
 
 SYSTEM_PROMPT = """You write scripts for YouTube Shorts for a no-commentary GTA 6 walkthrough channel.
 You get part of a video transcript: automatic captions of the game's dialogue. Each block starts with [seconds from the start of the video]. The captions contain mistakes, and censored words appear as [ __ ].
@@ -78,8 +85,9 @@ def to_seconds(stamp: str) -> int:
 def parse_transcript(text: str) -> list[tuple[int, str]]:
     """Turn a transcript copied from YouTube into [(seconds, text)].
 
-    Handles time stamps like 0.13, 12:41 or 1.02.03 on their own line, and drops the
-    spoken duplicates YouTube adds for screen readers ("0 sekunder", "1 minute, 2 seconds").
+    Handles time stamps like 0.13, 12:41 or 1.02.03, either on their own line or glued to
+    the text ("0.130 sekunderOkay."), and drops the spoken duplicates YouTube adds for
+    screen readers ("0 sekunder", "1 minute, 2 seconds").
     """
     blocks: list[list] = []
     current = None
@@ -87,8 +95,12 @@ def parse_transcript(text: str) -> list[tuple[int, str]]:
         line = raw.strip()
         if not line:
             continue
-        if TIME_RE.match(line):
-            current = [to_seconds(line), []]
+        stamp = STAMP_RE.match(line)
+        # Time only moves forward, so a caption that merely starts with a number like
+        # "2.50 is all I have" is not mistaken for a time stamp.
+        if stamp and (current is None or to_seconds(stamp.group(1)) >= current[0]):
+            rest = stamp.group(2).strip()
+            current = [to_seconds(stamp.group(1)), [rest] if rest else []]
             blocks.append(current)
         elif SPOKEN_RE.match(line) or current is None:
             continue
