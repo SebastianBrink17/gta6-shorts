@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T08:19:05+00:00",
+  "updated": "2026-12-02T06:36:48+00:00",
   "videos": [
     {
       "id": "002-lucia-went-back",
@@ -93,6 +93,19 @@
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-02T05:00:00Z"
+    },
+    {
+      "id": "008-lucia-gets-out-gta-6",
+      "title": "Lucia is Finally Out in GTA 6",
+      "created": "2026-12-02T06:36:48+00:00",
+      "status": "scheduled",
+      "duration": 20.11,
+      "voice": "piper",
+      "youtube_id": "3FxzSpuJK-8",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "publish_at": "2026-12-03T05:00:00Z"
     }
   ],
   "channel_history": [
