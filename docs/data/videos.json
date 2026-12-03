@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T08:13:18+00:00",
+  "updated": "2026-12-03T06:56:22+00:00",
   "videos": [
     {
       "id": "002-lucia-went-back",
@@ -120,6 +120,19 @@
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-03T05:00:00Z"
+    },
+    {
+      "id": "009-gta-6-lucia-prison-reunion",
+      "title": "GTA 6 Lucia and Jason Reunion",
+      "created": "2026-12-03T06:56:22+00:00",
+      "status": "scheduled",
+      "duration": 18.3,
+      "voice": "piper",
+      "youtube_id": "Exzbu4cuqP4",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "publish_at": "2026-12-04T05:00:00Z"
     }
   ],
   "channel_history": [
