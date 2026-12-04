@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T08:17:32+00:00",
+  "updated": "2026-12-04T05:48:24+00:00",
   "videos": [
     {
       "id": "002-lucia-went-back",
@@ -151,6 +151,19 @@
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-04T05:00:00Z"
+    },
+    {
+      "id": "010-jasons-terrible-safehouse-gta-6",
+      "title": "Jason's Terrible Safehouse in GTA 6",
+      "created": "2026-12-04T05:48:24+00:00",
+      "status": "scheduled",
+      "duration": 30.78,
+      "voice": "piper",
+      "youtube_id": "ZLaZxhMGhvY",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "publish_at": "2026-12-05T05:00:00Z"
     }
   ],
   "channel_history": [
