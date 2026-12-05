@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T07:08:12+00:00",
+  "updated": "2026-12-05T05:29:55+00:00",
   "videos": [
     {
       "id": "002-lucia-went-back",
@@ -186,6 +186,19 @@
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-05T05:00:00Z"
+    },
+    {
+      "id": "011-gta-6-underwater-heist-shark-attack",
+      "title": "Underwater Heist Gone Wrong in GTA 6",
+      "created": "2026-12-05T05:29:55+00:00",
+      "status": "scheduled",
+      "duration": 39.57,
+      "voice": "piper",
+      "youtube_id": "eNF6CUmYQoQ",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "publish_at": "2026-12-06T05:00:00Z"
     }
   ],
   "channel_history": [
