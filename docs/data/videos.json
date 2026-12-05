@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T05:29:55+00:00",
+  "updated": "2026-12-05T06:59:59+00:00",
   "videos": [
     {
       "id": "002-lucia-went-back",
@@ -71,6 +71,10 @@
         {
           "date": "2026-12-04",
           "views": 1
+        },
+        {
+          "date": "2026-12-05",
+          "views": 1
         }
       ]
     },
@@ -102,6 +106,10 @@
         {
           "date": "2026-12-04",
           "views": 4
+        },
+        {
+          "date": "2026-12-05",
+          "views": 4
         }
       ]
     },
@@ -129,6 +137,10 @@
         {
           "date": "2026-12-04",
           "views": 5
+        },
+        {
+          "date": "2026-12-05",
+          "views": 5
         }
       ]
     },
@@ -140,7 +152,7 @@
       "duration": 20.11,
       "voice": "piper",
       "youtube_id": "3FxzSpuJK-8",
-      "views": 6,
+      "views": 5,
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-03T05:00:00Z",
@@ -152,6 +164,10 @@
         {
           "date": "2026-12-04",
           "views": 6
+        },
+        {
+          "date": "2026-12-05",
+          "views": 5
         }
       ]
     },
@@ -163,7 +179,7 @@
       "duration": 18.3,
       "voice": "piper",
       "youtube_id": "Exzbu4cuqP4",
-      "views": 3,
+      "views": 11,
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-04T05:00:00Z",
@@ -171,6 +187,10 @@
         {
           "date": "2026-12-04",
           "views": 3
+        },
+        {
+          "date": "2026-12-05",
+          "views": 11
         }
       ]
     },
@@ -178,14 +198,20 @@
       "id": "010-jasons-terrible-safehouse-gta-6",
       "title": "Jason's Terrible Safehouse in GTA 6",
       "created": "2026-12-04T05:48:24+00:00",
-      "status": "scheduled",
+      "status": "published",
       "duration": 30.78,
       "voice": "piper",
       "youtube_id": "ZLaZxhMGhvY",
-      "views": 0,
+      "views": 5,
       "likes": 0,
       "comments": 0,
-      "publish_at": "2026-12-05T05:00:00Z"
+      "publish_at": "2026-12-05T05:00:00Z",
+      "history": [
+        {
+          "date": "2026-12-05",
+          "views": 5
+        }
+      ]
     },
     {
       "id": "011-gta-6-underwater-heist-shark-attack",
@@ -237,20 +263,26 @@
       "subscribers": 7,
       "views": 9298,
       "videos": 110
+    },
+    {
+      "date": "2026-12-05",
+      "subscribers": 7,
+      "views": 9332,
+      "videos": 112
     }
   ],
   "daily_report": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "lines": [
-      "Channel: 7 subscribers, 9298 total views (+0 subscribers, +7 views since 2026-12-03)",
-      "Shorts: 9 created, 5 published",
-      "Scheduled: Jason's Terrible Safehouse in GTA 6 (goes public 2026-12-05T05:00:00Z unless you delete it)",
+      "Channel: 7 subscribers, 9332 total views (+0 subscribers, +34 views since 2026-12-04)",
+      "Shorts: 10 created, 6 published",
+      "Scheduled: Underwater Heist Gone Wrong in GTA 6 (goes public 2026-12-06T05:00:00Z unless you delete it)",
       "Not public after the publish time (deleted, or held private by YouTube): Lucia's Early Release in GTA 6; Why Jason Stole a Car in GTA 6",
-      "Lucia is Finally Out in GTA 6: 6 views, 0 likes, 0 comments (+2 since last report)",
-      "Jason Tried to Protect Lucia in GTA 6: 5 views, 0 likes, 0 comments (+1 since last report)",
+      "GTA 6 Lucia and Jason Reunion: 11 views, 0 likes, 0 comments (+8 since last report)",
+      "Jason Tried to Protect Lucia in GTA 6: 5 views, 0 likes, 0 comments (+0 since last report)",
+      "Lucia is Finally Out in GTA 6: 5 views, 0 likes, 0 comments (-1 since last report)",
+      "Jason's Terrible Safehouse in GTA 6: 5 views, 0 likes, 0 comments",
       "Lucia's Robbery Gone Wrong in GTA 6: 4 views, 0 likes, 0 comments (+0 since last report)",
-      "GTA 6 Lucia and Jason Reunion: 3 views, 0 likes, 0 comments",
-      "A Smuggling Job Gone Wrong in GTA 6: 1 views, 0 likes, 0 comments (+1 since last report)",
       "Rendered but not found on YouTube yet: Why Lucia Went Back (GTA 6)"
     ]
   }
