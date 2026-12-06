@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T05:30:33+00:00",
+  "updated": "2026-12-06T06:59:26+00:00",
   "videos": [
     {
       "id": "002-lucia-went-back",
@@ -75,6 +75,10 @@
         {
           "date": "2026-12-05",
           "views": 1
+        },
+        {
+          "date": "2026-12-06",
+          "views": 1
         }
       ]
     },
@@ -110,6 +114,10 @@
         {
           "date": "2026-12-05",
           "views": 4
+        },
+        {
+          "date": "2026-12-06",
+          "views": 4
         }
       ]
     },
@@ -141,6 +149,10 @@
         {
           "date": "2026-12-05",
           "views": 5
+        },
+        {
+          "date": "2026-12-06",
+          "views": 5
         }
       ]
     },
@@ -168,6 +180,10 @@
         {
           "date": "2026-12-05",
           "views": 5
+        },
+        {
+          "date": "2026-12-06",
+          "views": 5
         }
       ]
     },
@@ -191,6 +207,10 @@
         {
           "date": "2026-12-05",
           "views": 11
+        },
+        {
+          "date": "2026-12-06",
+          "views": 11
         }
       ]
     },
@@ -202,7 +222,7 @@
       "duration": 30.78,
       "voice": "piper",
       "youtube_id": "ZLaZxhMGhvY",
-      "views": 5,
+      "views": 83,
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-05T05:00:00Z",
@@ -210,6 +230,10 @@
         {
           "date": "2026-12-05",
           "views": 5
+        },
+        {
+          "date": "2026-12-06",
+          "views": 83
         }
       ]
     },
@@ -217,14 +241,20 @@
       "id": "011-gta-6-underwater-heist-shark-attack",
       "title": "Underwater Heist Gone Wrong in GTA 6",
       "created": "2026-12-05T05:29:55+00:00",
-      "status": "scheduled",
+      "status": "published",
       "duration": 39.57,
       "voice": "piper",
       "youtube_id": "eNF6CUmYQoQ",
-      "views": 0,
+      "views": 2,
       "likes": 0,
       "comments": 0,
-      "publish_at": "2026-12-06T05:00:00Z"
+      "publish_at": "2026-12-06T05:00:00Z",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "views": 2
+        }
+      ]
     },
     {
       "id": "012-jason-secret-mercenary-past-gta-6",
@@ -282,19 +312,25 @@
       "subscribers": 7,
       "views": 9332,
       "videos": 112
+    },
+    {
+      "date": "2026-12-06",
+      "subscribers": 7,
+      "views": 456,
+      "videos": 112
     }
   ],
   "daily_report": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "lines": [
-      "Channel: 7 subscribers, 9332 total views (+0 subscribers, +34 views since 2026-12-04)",
-      "Shorts: 10 created, 6 published",
-      "Scheduled: Underwater Heist Gone Wrong in GTA 6 (goes public 2026-12-06T05:00:00Z unless you delete it)",
+      "Channel: 7 subscribers, 456 total views (+0 subscribers, -8876 views since 2026-12-05)",
+      "Shorts: 11 created, 7 published",
+      "Scheduled: Jason's Secret Mercenary Past in GTA 6 (goes public 2026-12-07T05:00:00Z unless you delete it)",
       "Not public after the publish time (deleted, or held private by YouTube): Lucia's Early Release in GTA 6; Why Jason Stole a Car in GTA 6",
-      "GTA 6 Lucia and Jason Reunion: 11 views, 0 likes, 0 comments (+8 since last report)",
+      "Jason's Terrible Safehouse in GTA 6: 83 views, 0 likes, 0 comments (+78 since last report)",
+      "GTA 6 Lucia and Jason Reunion: 11 views, 0 likes, 0 comments (+0 since last report)",
       "Jason Tried to Protect Lucia in GTA 6: 5 views, 0 likes, 0 comments (+0 since last report)",
-      "Lucia is Finally Out in GTA 6: 5 views, 0 likes, 0 comments (-1 since last report)",
-      "Jason's Terrible Safehouse in GTA 6: 5 views, 0 likes, 0 comments",
+      "Lucia is Finally Out in GTA 6: 5 views, 0 likes, 0 comments (+0 since last report)",
       "Lucia's Robbery Gone Wrong in GTA 6: 4 views, 0 likes, 0 comments (+0 since last report)",
       "Rendered but not found on YouTube yet: Why Lucia Went Back (GTA 6)"
     ]
