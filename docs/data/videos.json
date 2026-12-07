@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T06:59:26+00:00",
+  "updated": "2026-12-07T05:45:15+00:00",
   "videos": [
     {
       "id": "002-lucia-went-back",
@@ -268,6 +268,19 @@
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-07T05:00:00Z"
+    },
+    {
+      "id": "013-cals-decorating-advice-gta-6",
+      "title": "Cal's Hilarious Decorating Advice in GTA 6",
+      "created": "2026-12-07T05:45:15+00:00",
+      "status": "scheduled",
+      "duration": 35.1,
+      "voice": "piper",
+      "youtube_id": "8_xMVCxfv-k",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "publish_at": "2026-12-08T05:00:00Z"
     }
   ],
   "channel_history": [
