@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T07:25:41+00:00",
+  "updated": "2026-12-08T05:30:53+00:00",
   "videos": [
     {
       "id": "002-lucia-went-back",
@@ -315,6 +315,19 @@
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-08T05:00:00Z"
+    },
+    {
+      "id": "014-hunting-spanish-doubloons-gta-6",
+      "title": "Hunting Spanish Doubloons in GTA 6",
+      "created": "2026-12-08T05:30:53+00:00",
+      "status": "scheduled",
+      "duration": 33.73,
+      "voice": "piper",
+      "youtube_id": "AC5fepy3Hl8",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "publish_at": "2026-12-09T05:00:00Z"
     }
   ],
   "channel_history": [
