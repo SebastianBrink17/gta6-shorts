@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T07:07:22+00:00",
+  "updated": "2026-12-09T06:09:27+00:00",
   "videos": [
     {
       "id": "002-lucia-went-back",
@@ -366,6 +366,19 @@
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-09T05:00:00Z"
+    },
+    {
+      "id": "015-worst-scuba-tour-gta-6",
+      "title": "The Worst Scuba Tour in GTA 6",
+      "created": "2026-12-09T06:09:27+00:00",
+      "status": "scheduled",
+      "duration": 33.53,
+      "voice": "piper",
+      "youtube_id": "t1Vh_wHonbU",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "publish_at": "2026-12-10T05:00:00Z"
     }
   ],
   "channel_history": [
