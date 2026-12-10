@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T06:14:08+00:00",
+  "updated": "2026-12-10T07:45:03+00:00",
   "videos": [
     {
       "id": "002-lucia-went-back",
@@ -91,6 +91,10 @@
         {
           "date": "2026-12-09",
           "views": 1
+        },
+        {
+          "date": "2026-12-10",
+          "views": 1
         }
       ]
     },
@@ -142,6 +146,10 @@
         {
           "date": "2026-12-09",
           "views": 4
+        },
+        {
+          "date": "2026-12-10",
+          "views": 4
         }
       ]
     },
@@ -189,6 +197,10 @@
         {
           "date": "2026-12-09",
           "views": 5
+        },
+        {
+          "date": "2026-12-10",
+          "views": 5
         }
       ]
     },
@@ -232,6 +244,10 @@
         {
           "date": "2026-12-09",
           "views": 5
+        },
+        {
+          "date": "2026-12-10",
+          "views": 5
         }
       ]
     },
@@ -271,6 +287,10 @@
         {
           "date": "2026-12-09",
           "views": 11
+        },
+        {
+          "date": "2026-12-10",
+          "views": 11
         }
       ]
     },
@@ -306,6 +326,10 @@
         {
           "date": "2026-12-09",
           "views": 104
+        },
+        {
+          "date": "2026-12-10",
+          "views": 104
         }
       ]
     },
@@ -337,6 +361,10 @@
         {
           "date": "2026-12-09",
           "views": 2
+        },
+        {
+          "date": "2026-12-10",
+          "views": 2
         }
       ]
     },
@@ -364,6 +392,10 @@
         {
           "date": "2026-12-09",
           "views": 4
+        },
+        {
+          "date": "2026-12-10",
+          "views": 4
         }
       ]
     },
@@ -375,7 +407,7 @@
       "duration": 35.1,
       "voice": "piper",
       "youtube_id": "8_xMVCxfv-k",
-      "views": 3,
+      "views": 4,
       "likes": 1,
       "comments": 0,
       "publish_at": "2026-12-08T05:00:00Z",
@@ -387,6 +419,10 @@
         {
           "date": "2026-12-09",
           "views": 3
+        },
+        {
+          "date": "2026-12-10",
+          "views": 4
         }
       ]
     },
@@ -398,7 +434,7 @@
       "duration": 33.73,
       "voice": "piper",
       "youtube_id": "AC5fepy3Hl8",
-      "views": 2,
+      "views": 4,
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-09T05:00:00Z",
@@ -406,6 +442,10 @@
         {
           "date": "2026-12-09",
           "views": 2
+        },
+        {
+          "date": "2026-12-10",
+          "views": 4
         }
       ]
     },
@@ -413,14 +453,20 @@
       "id": "015-worst-scuba-tour-gta-6",
       "title": "The Worst Scuba Tour in GTA 6",
       "created": "2026-12-09T06:09:27+00:00",
-      "status": "scheduled",
+      "status": "published",
       "duration": 33.53,
       "voice": "piper",
       "youtube_id": "t1Vh_wHonbU",
-      "views": 0,
+      "views": 2,
       "likes": 0,
       "comments": 0,
-      "publish_at": "2026-12-10T05:00:00Z"
+      "publish_at": "2026-12-10T05:00:00Z",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "views": 2
+        }
+      ]
     },
     {
       "id": "016-why-lucia-ghosted-jason-gta-6",
@@ -502,14 +548,20 @@
       "subscribers": 7,
       "views": 500,
       "videos": 116
+    },
+    {
+      "date": "2026-12-10",
+      "subscribers": 7,
+      "views": 503,
+      "videos": 118
     }
   ],
   "daily_report": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "lines": [
-      "Channel: 7 subscribers, 500 total views (+0 subscribers, +7 views since 2026-12-08)",
-      "Shorts: 14 created, 10 published",
-      "Scheduled: The Worst Scuba Tour in GTA 6 (goes public 2026-12-10T05:00:00Z unless you delete it)",
+      "Channel: 7 subscribers, 503 total views (+0 subscribers, +3 views since 2026-12-09)",
+      "Shorts: 15 created, 11 published",
+      "Scheduled: Why Lucia Ghosted Jason in GTA 6 (goes public 2026-12-11T05:00:00Z unless you delete it)",
       "Not public after the publish time (deleted, or held private by YouTube): Lucia's Early Release in GTA 6; Why Jason Stole a Car in GTA 6",
       "Jason's Terrible Safehouse in GTA 6: 104 views, 0 likes, 0 comments (+0 since last report)",
       "GTA 6 Lucia and Jason Reunion: 11 views, 0 likes, 0 comments (+0 since last report)",
