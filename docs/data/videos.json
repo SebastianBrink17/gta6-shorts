@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T07:37:19+00:00",
+  "updated": "2026-12-10T06:14:08+00:00",
   "videos": [
     {
       "id": "002-lucia-went-back",
@@ -421,6 +421,19 @@
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-10T05:00:00Z"
+    },
+    {
+      "id": "016-why-lucia-ghosted-jason-gta-6",
+      "title": "Why Lucia Ghosted Jason in GTA 6",
+      "created": "2026-12-10T06:14:08+00:00",
+      "status": "scheduled",
+      "duration": 42.34,
+      "voice": "piper",
+      "youtube_id": "2PDhQV603-U",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "publish_at": "2026-12-11T05:00:00Z"
     }
   ],
   "channel_history": [
