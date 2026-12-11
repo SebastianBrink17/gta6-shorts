@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T07:45:03+00:00",
+  "updated": "2026-12-11T06:06:38+00:00",
   "videos": [
     {
       "id": "002-lucia-went-back",
@@ -480,6 +480,19 @@
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-11T05:00:00Z"
+    },
+    {
+      "id": "017-gta-6-craziest-conspiracy-theorist",
+      "title": "GTA 6's Craziest Conspiracy Theorist",
+      "created": "2026-12-11T06:06:38+00:00",
+      "status": "scheduled",
+      "duration": 28.11,
+      "voice": "piper",
+      "youtube_id": "trrs1H_aGzk",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "publish_at": "2026-12-12T05:00:00Z"
     }
   ],
   "channel_history": [
