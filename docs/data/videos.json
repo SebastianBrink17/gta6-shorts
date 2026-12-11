@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T06:06:38+00:00",
+  "updated": "2026-12-11T07:37:15+00:00",
   "videos": [
     {
       "id": "002-lucia-went-back",
@@ -95,6 +95,10 @@
         {
           "date": "2026-12-10",
           "views": 1
+        },
+        {
+          "date": "2026-12-11",
+          "views": 1
         }
       ]
     },
@@ -150,6 +154,10 @@
         {
           "date": "2026-12-10",
           "views": 4
+        },
+        {
+          "date": "2026-12-11",
+          "views": 4
         }
       ]
     },
@@ -201,6 +209,10 @@
         {
           "date": "2026-12-10",
           "views": 5
+        },
+        {
+          "date": "2026-12-11",
+          "views": 5
         }
       ]
     },
@@ -248,6 +260,10 @@
         {
           "date": "2026-12-10",
           "views": 5
+        },
+        {
+          "date": "2026-12-11",
+          "views": 5
         }
       ]
     },
@@ -291,6 +307,10 @@
         {
           "date": "2026-12-10",
           "views": 11
+        },
+        {
+          "date": "2026-12-11",
+          "views": 11
         }
       ]
     },
@@ -330,6 +350,10 @@
         {
           "date": "2026-12-10",
           "views": 104
+        },
+        {
+          "date": "2026-12-11",
+          "views": 104
         }
       ]
     },
@@ -365,6 +389,10 @@
         {
           "date": "2026-12-10",
           "views": 2
+        },
+        {
+          "date": "2026-12-11",
+          "views": 2
         }
       ]
     },
@@ -396,6 +424,10 @@
         {
           "date": "2026-12-10",
           "views": 4
+        },
+        {
+          "date": "2026-12-11",
+          "views": 4
         }
       ]
     },
@@ -423,6 +455,10 @@
         {
           "date": "2026-12-10",
           "views": 4
+        },
+        {
+          "date": "2026-12-11",
+          "views": 4
         }
       ]
     },
@@ -446,6 +482,10 @@
         {
           "date": "2026-12-10",
           "views": 4
+        },
+        {
+          "date": "2026-12-11",
+          "views": 4
         }
       ]
     },
@@ -465,6 +505,10 @@
         {
           "date": "2026-12-10",
           "views": 2
+        },
+        {
+          "date": "2026-12-11",
+          "views": 2
         }
       ]
     },
@@ -472,14 +516,20 @@
       "id": "016-why-lucia-ghosted-jason-gta-6",
       "title": "Why Lucia Ghosted Jason in GTA 6",
       "created": "2026-12-10T06:14:08+00:00",
-      "status": "scheduled",
+      "status": "published",
       "duration": 42.34,
       "voice": "piper",
       "youtube_id": "2PDhQV603-U",
-      "views": 0,
+      "views": 3,
       "likes": 0,
       "comments": 0,
-      "publish_at": "2026-12-11T05:00:00Z"
+      "publish_at": "2026-12-11T05:00:00Z",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "views": 3
+        }
+      ]
     },
     {
       "id": "017-gta-6-craziest-conspiracy-theorist",
@@ -567,14 +617,20 @@
       "subscribers": 7,
       "views": 503,
       "videos": 118
+    },
+    {
+      "date": "2026-12-11",
+      "subscribers": 7,
+      "views": 507,
+      "videos": 120
     }
   ],
   "daily_report": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "lines": [
-      "Channel: 7 subscribers, 503 total views (+0 subscribers, +3 views since 2026-12-09)",
-      "Shorts: 15 created, 11 published",
-      "Scheduled: Why Lucia Ghosted Jason in GTA 6 (goes public 2026-12-11T05:00:00Z unless you delete it)",
+      "Channel: 7 subscribers, 507 total views (+0 subscribers, +4 views since 2026-12-10)",
+      "Shorts: 16 created, 12 published",
+      "Scheduled: GTA 6's Craziest Conspiracy Theorist (goes public 2026-12-12T05:00:00Z unless you delete it)",
       "Not public after the publish time (deleted, or held private by YouTube): Lucia's Early Release in GTA 6; Why Jason Stole a Car in GTA 6",
       "Jason's Terrible Safehouse in GTA 6: 104 views, 0 likes, 0 comments (+0 since last report)",
       "GTA 6 Lucia and Jason Reunion: 11 views, 0 likes, 0 comments (+0 since last report)",
