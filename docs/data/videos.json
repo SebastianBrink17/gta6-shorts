@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T06:02:54+00:00",
+  "updated": "2026-12-12T07:20:43+00:00",
   "videos": [
     {
       "id": "002-lucia-went-back",
@@ -99,6 +99,10 @@
         {
           "date": "2026-12-11",
           "views": 1
+        },
+        {
+          "date": "2026-12-12",
+          "views": 1
         }
       ]
     },
@@ -158,6 +162,10 @@
         {
           "date": "2026-12-11",
           "views": 4
+        },
+        {
+          "date": "2026-12-12",
+          "views": 4
         }
       ]
     },
@@ -213,6 +221,10 @@
         {
           "date": "2026-12-11",
           "views": 5
+        },
+        {
+          "date": "2026-12-12",
+          "views": 5
         }
       ]
     },
@@ -264,6 +276,10 @@
         {
           "date": "2026-12-11",
           "views": 5
+        },
+        {
+          "date": "2026-12-12",
+          "views": 5
         }
       ]
     },
@@ -311,6 +327,10 @@
         {
           "date": "2026-12-11",
           "views": 11
+        },
+        {
+          "date": "2026-12-12",
+          "views": 11
         }
       ]
     },
@@ -322,7 +342,7 @@
       "duration": 30.78,
       "voice": "piper",
       "youtube_id": "ZLaZxhMGhvY",
-      "views": 104,
+      "views": 105,
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-05T05:00:00Z",
@@ -354,6 +374,10 @@
         {
           "date": "2026-12-11",
           "views": 104
+        },
+        {
+          "date": "2026-12-12",
+          "views": 105
         }
       ]
     },
@@ -393,6 +417,10 @@
         {
           "date": "2026-12-11",
           "views": 2
+        },
+        {
+          "date": "2026-12-12",
+          "views": 2
         }
       ]
     },
@@ -428,6 +456,10 @@
         {
           "date": "2026-12-11",
           "views": 4
+        },
+        {
+          "date": "2026-12-12",
+          "views": 4
         }
       ]
     },
@@ -459,6 +491,10 @@
         {
           "date": "2026-12-11",
           "views": 4
+        },
+        {
+          "date": "2026-12-12",
+          "views": 4
         }
       ]
     },
@@ -470,7 +506,7 @@
       "duration": 33.73,
       "voice": "piper",
       "youtube_id": "AC5fepy3Hl8",
-      "views": 4,
+      "views": 5,
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-09T05:00:00Z",
@@ -486,6 +522,10 @@
         {
           "date": "2026-12-11",
           "views": 4
+        },
+        {
+          "date": "2026-12-12",
+          "views": 5
         }
       ]
     },
@@ -509,6 +549,10 @@
         {
           "date": "2026-12-11",
           "views": 2
+        },
+        {
+          "date": "2026-12-12",
+          "views": 2
         }
       ]
     },
@@ -520,7 +564,7 @@
       "duration": 42.34,
       "voice": "piper",
       "youtube_id": "2PDhQV603-U",
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-11T05:00:00Z",
@@ -528,6 +572,10 @@
         {
           "date": "2026-12-11",
           "views": 3
+        },
+        {
+          "date": "2026-12-12",
+          "views": 4
         }
       ]
     },
@@ -535,14 +583,20 @@
       "id": "017-gta-6-craziest-conspiracy-theorist",
       "title": "GTA 6's Craziest Conspiracy Theorist",
       "created": "2026-12-11T06:06:38+00:00",
-      "status": "scheduled",
+      "status": "published",
       "duration": 28.11,
       "voice": "piper",
       "youtube_id": "trrs1H_aGzk",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 0,
-      "publish_at": "2026-12-12T05:00:00Z"
+      "publish_at": "2026-12-12T05:00:00Z",
+      "history": [
+        {
+          "date": "2026-12-12",
+          "views": 1
+        }
+      ]
     },
     {
       "id": "018-jasons-welcome-gifts-for-lucia",
@@ -636,20 +690,26 @@
       "subscribers": 7,
       "views": 507,
       "videos": 120
+    },
+    {
+      "date": "2026-12-12",
+      "subscribers": 7,
+      "views": 514,
+      "videos": 121
     }
   ],
   "daily_report": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "lines": [
-      "Channel: 7 subscribers, 507 total views (+0 subscribers, +4 views since 2026-12-10)",
-      "Shorts: 16 created, 12 published",
-      "Scheduled: GTA 6's Craziest Conspiracy Theorist (goes public 2026-12-12T05:00:00Z unless you delete it)",
+      "Channel: 7 subscribers, 514 total views (+0 subscribers, +7 views since 2026-12-11)",
+      "Shorts: 17 created, 13 published",
+      "Scheduled: Jason's Welcome Gifts for Lucia in GTA 6 (goes public 2026-12-13T05:00:00Z unless you delete it)",
       "Not public after the publish time (deleted, or held private by YouTube): Lucia's Early Release in GTA 6; Why Jason Stole a Car in GTA 6",
-      "Jason's Terrible Safehouse in GTA 6: 104 views, 0 likes, 0 comments (+0 since last report)",
+      "Jason's Terrible Safehouse in GTA 6: 105 views, 0 likes, 0 comments (+1 since last report)",
       "GTA 6 Lucia and Jason Reunion: 11 views, 0 likes, 0 comments (+0 since last report)",
       "Jason Tried to Protect Lucia in GTA 6: 5 views, 0 likes, 0 comments (+0 since last report)",
       "Lucia is Finally Out in GTA 6: 5 views, 0 likes, 0 comments (+0 since last report)",
-      "Lucia's Robbery Gone Wrong in GTA 6: 4 views, 0 likes, 0 comments (+0 since last report)",
+      "Hunting Spanish Doubloons in GTA 6: 5 views, 0 likes, 0 comments (+1 since last report)",
       "Rendered but not found on YouTube yet: Why Lucia Went Back (GTA 6)"
     ]
   }
