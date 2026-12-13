@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T07:20:43+00:00",
+  "updated": "2026-12-13T06:37:12+00:00",
   "videos": [
     {
       "id": "002-lucia-went-back",
@@ -610,6 +610,19 @@
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-13T05:00:00Z"
+    },
+    {
+      "id": "019-how-jason-and-lucia-first-met",
+      "title": "How Jason and Lucia First Met in GTA 6",
+      "created": "2026-12-13T06:37:12+00:00",
+      "status": "scheduled",
+      "duration": 41.07,
+      "voice": "piper",
+      "youtube_id": "6hUg_MyiKfU",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "publish_at": "2026-12-14T05:00:00Z"
     }
   ],
   "channel_history": [
