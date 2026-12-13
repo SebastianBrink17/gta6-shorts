@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T06:37:12+00:00",
+  "updated": "2026-12-13T07:50:22+00:00",
   "videos": [
     {
       "id": "002-lucia-went-back",
@@ -103,6 +103,10 @@
         {
           "date": "2026-12-12",
           "views": 1
+        },
+        {
+          "date": "2026-12-13",
+          "views": 1
         }
       ]
     },
@@ -166,6 +170,10 @@
         {
           "date": "2026-12-12",
           "views": 4
+        },
+        {
+          "date": "2026-12-13",
+          "views": 4
         }
       ]
     },
@@ -225,6 +233,10 @@
         {
           "date": "2026-12-12",
           "views": 5
+        },
+        {
+          "date": "2026-12-13",
+          "views": 5
         }
       ]
     },
@@ -280,6 +292,10 @@
         {
           "date": "2026-12-12",
           "views": 5
+        },
+        {
+          "date": "2026-12-13",
+          "views": 5
         }
       ]
     },
@@ -331,6 +347,10 @@
         {
           "date": "2026-12-12",
           "views": 11
+        },
+        {
+          "date": "2026-12-13",
+          "views": 11
         }
       ]
     },
@@ -378,6 +398,10 @@
         {
           "date": "2026-12-12",
           "views": 105
+        },
+        {
+          "date": "2026-12-13",
+          "views": 105
         }
       ]
     },
@@ -421,6 +445,10 @@
         {
           "date": "2026-12-12",
           "views": 2
+        },
+        {
+          "date": "2026-12-13",
+          "views": 2
         }
       ]
     },
@@ -460,6 +488,10 @@
         {
           "date": "2026-12-12",
           "views": 4
+        },
+        {
+          "date": "2026-12-13",
+          "views": 4
         }
       ]
     },
@@ -471,7 +503,7 @@
       "duration": 35.1,
       "voice": "piper",
       "youtube_id": "8_xMVCxfv-k",
-      "views": 4,
+      "views": 5,
       "likes": 1,
       "comments": 0,
       "publish_at": "2026-12-08T05:00:00Z",
@@ -495,6 +527,10 @@
         {
           "date": "2026-12-12",
           "views": 4
+        },
+        {
+          "date": "2026-12-13",
+          "views": 5
         }
       ]
     },
@@ -526,6 +562,10 @@
         {
           "date": "2026-12-12",
           "views": 5
+        },
+        {
+          "date": "2026-12-13",
+          "views": 5
         }
       ]
     },
@@ -553,6 +593,10 @@
         {
           "date": "2026-12-12",
           "views": 2
+        },
+        {
+          "date": "2026-12-13",
+          "views": 2
         }
       ]
     },
@@ -576,6 +620,10 @@
         {
           "date": "2026-12-12",
           "views": 4
+        },
+        {
+          "date": "2026-12-13",
+          "views": 4
         }
       ]
     },
@@ -595,6 +643,10 @@
         {
           "date": "2026-12-12",
           "views": 1
+        },
+        {
+          "date": "2026-12-13",
+          "views": 1
         }
       ]
     },
@@ -602,14 +654,20 @@
       "id": "018-jasons-welcome-gifts-for-lucia",
       "title": "Jason's Welcome Gifts for Lucia in GTA 6",
       "created": "2026-12-12T06:02:54+00:00",
-      "status": "scheduled",
+      "status": "published",
       "duration": 28.74,
       "voice": "piper",
       "youtube_id": "bj78oRbwER0",
-      "views": 0,
-      "likes": 0,
+      "views": 3,
+      "likes": 1,
       "comments": 0,
-      "publish_at": "2026-12-13T05:00:00Z"
+      "publish_at": "2026-12-13T05:00:00Z",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "views": 3
+        }
+      ]
     },
     {
       "id": "019-how-jason-and-lucia-first-met",
@@ -709,20 +767,26 @@
       "subscribers": 7,
       "views": 514,
       "videos": 121
+    },
+    {
+      "date": "2026-12-13",
+      "subscribers": 7,
+      "views": 525,
+      "videos": 122
     }
   ],
   "daily_report": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "lines": [
-      "Channel: 7 subscribers, 514 total views (+0 subscribers, +7 views since 2026-12-11)",
-      "Shorts: 17 created, 13 published",
-      "Scheduled: Jason's Welcome Gifts for Lucia in GTA 6 (goes public 2026-12-13T05:00:00Z unless you delete it)",
+      "Channel: 7 subscribers, 525 total views (+0 subscribers, +11 views since 2026-12-12)",
+      "Shorts: 18 created, 14 published",
+      "Scheduled: How Jason and Lucia First Met in GTA 6 (goes public 2026-12-14T05:00:00Z unless you delete it)",
       "Not public after the publish time (deleted, or held private by YouTube): Lucia's Early Release in GTA 6; Why Jason Stole a Car in GTA 6",
-      "Jason's Terrible Safehouse in GTA 6: 105 views, 0 likes, 0 comments (+1 since last report)",
+      "Jason's Terrible Safehouse in GTA 6: 105 views, 0 likes, 0 comments (+0 since last report)",
       "GTA 6 Lucia and Jason Reunion: 11 views, 0 likes, 0 comments (+0 since last report)",
       "Jason Tried to Protect Lucia in GTA 6: 5 views, 0 likes, 0 comments (+0 since last report)",
       "Lucia is Finally Out in GTA 6: 5 views, 0 likes, 0 comments (+0 since last report)",
-      "Hunting Spanish Doubloons in GTA 6: 5 views, 0 likes, 0 comments (+1 since last report)",
+      "Cal's Hilarious Decorating Advice in GTA 6: 5 views, 1 likes, 0 comments (+1 since last report)",
       "Rendered but not found on YouTube yet: Why Lucia Went Back (GTA 6)"
     ]
   }
