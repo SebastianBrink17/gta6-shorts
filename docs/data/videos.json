@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T08:05:08+00:00",
+  "updated": "2026-12-15T06:15:42+00:00",
   "videos": [
     {
       "id": "002-lucia-went-back",
@@ -756,6 +756,19 @@
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-15T05:00:00Z"
+    },
+    {
+      "id": "021-no-refunds-scuba-diving-gta-6",
+      "title": "No Refunds for Scuba Diving in GTA 6",
+      "created": "2026-12-15T06:15:42+00:00",
+      "status": "scheduled",
+      "duration": 39.0,
+      "voice": "piper",
+      "youtube_id": "_ux3Jqk7-Fo",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "publish_at": "2026-12-16T05:00:00Z"
     }
   ],
   "channel_history": [
