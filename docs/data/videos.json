@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T06:15:42+00:00",
+  "updated": "2026-12-15T07:43:03+00:00",
   "videos": [
     {
       "id": "002-lucia-went-back",
@@ -111,6 +111,10 @@
         {
           "date": "2026-12-14",
           "views": 1
+        },
+        {
+          "date": "2026-12-15",
+          "views": 1
         }
       ]
     },
@@ -182,6 +186,10 @@
         {
           "date": "2026-12-14",
           "views": 4
+        },
+        {
+          "date": "2026-12-15",
+          "views": 4
         }
       ]
     },
@@ -249,6 +257,10 @@
         {
           "date": "2026-12-14",
           "views": 5
+        },
+        {
+          "date": "2026-12-15",
+          "views": 5
         }
       ]
     },
@@ -312,6 +324,10 @@
         {
           "date": "2026-12-14",
           "views": 5
+        },
+        {
+          "date": "2026-12-15",
+          "views": 5
         }
       ]
     },
@@ -371,6 +387,10 @@
         {
           "date": "2026-12-14",
           "views": 11
+        },
+        {
+          "date": "2026-12-15",
+          "views": 11
         }
       ]
     },
@@ -426,6 +446,10 @@
         {
           "date": "2026-12-14",
           "views": 106
+        },
+        {
+          "date": "2026-12-15",
+          "views": 106
         }
       ]
     },
@@ -437,7 +461,7 @@
       "duration": 39.57,
       "voice": "piper",
       "youtube_id": "eNF6CUmYQoQ",
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-06T05:00:00Z",
@@ -477,6 +501,10 @@
         {
           "date": "2026-12-14",
           "views": 2
+        },
+        {
+          "date": "2026-12-15",
+          "views": 3
         }
       ]
     },
@@ -524,6 +552,10 @@
         {
           "date": "2026-12-14",
           "views": 4
+        },
+        {
+          "date": "2026-12-15",
+          "views": 4
         }
       ]
     },
@@ -567,6 +599,10 @@
         {
           "date": "2026-12-14",
           "views": 5
+        },
+        {
+          "date": "2026-12-15",
+          "views": 5
         }
       ]
     },
@@ -606,6 +642,10 @@
         {
           "date": "2026-12-14",
           "views": 5
+        },
+        {
+          "date": "2026-12-15",
+          "views": 5
         }
       ]
     },
@@ -641,6 +681,10 @@
         {
           "date": "2026-12-14",
           "views": 2
+        },
+        {
+          "date": "2026-12-15",
+          "views": 2
         }
       ]
     },
@@ -672,6 +716,10 @@
         {
           "date": "2026-12-14",
           "views": 4
+        },
+        {
+          "date": "2026-12-15",
+          "views": 4
         }
       ]
     },
@@ -683,7 +731,7 @@
       "duration": 28.11,
       "voice": "piper",
       "youtube_id": "trrs1H_aGzk",
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-12T05:00:00Z",
@@ -699,6 +747,10 @@
         {
           "date": "2026-12-14",
           "views": 1
+        },
+        {
+          "date": "2026-12-15",
+          "views": 2
         }
       ]
     },
@@ -722,6 +774,10 @@
         {
           "date": "2026-12-14",
           "views": 5
+        },
+        {
+          "date": "2026-12-15",
+          "views": 5
         }
       ]
     },
@@ -733,7 +789,7 @@
       "duration": 41.07,
       "voice": "piper",
       "youtube_id": "6hUg_MyiKfU",
-      "views": 2,
+      "views": 7,
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-14T05:00:00Z",
@@ -741,6 +797,10 @@
         {
           "date": "2026-12-14",
           "views": 2
+        },
+        {
+          "date": "2026-12-15",
+          "views": 7
         }
       ]
     },
@@ -748,14 +808,20 @@
       "id": "020-jasons-craziest-tenant-in-gta-6",
       "title": "Jason's Craziest Tenant in GTA 6",
       "created": "2026-12-14T06:29:01+00:00",
-      "status": "scheduled",
+      "status": "published",
       "duration": 37.87,
       "voice": "piper",
       "youtube_id": "XF8FDuJsi-U",
-      "views": 0,
+      "views": 2,
       "likes": 0,
       "comments": 0,
-      "publish_at": "2026-12-15T05:00:00Z"
+      "publish_at": "2026-12-15T05:00:00Z",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "views": 2
+        }
+      ]
     },
     {
       "id": "021-no-refunds-scuba-diving-gta-6",
@@ -867,20 +933,26 @@
       "subscribers": 7,
       "views": 531,
       "videos": 124
+    },
+    {
+      "date": "2026-12-15",
+      "subscribers": 7,
+      "views": 538,
+      "videos": 125
     }
   ],
   "daily_report": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "lines": [
-      "Channel: 7 subscribers, 531 total views (+0 subscribers, +6 views since 2026-12-13)",
-      "Shorts: 19 created, 15 published",
-      "Scheduled: Jason's Craziest Tenant in GTA 6 (goes public 2026-12-15T05:00:00Z unless you delete it)",
+      "Channel: 7 subscribers, 538 total views (+0 subscribers, +7 views since 2026-12-14)",
+      "Shorts: 20 created, 16 published",
+      "Scheduled: No Refunds for Scuba Diving in GTA 6 (goes public 2026-12-16T05:00:00Z unless you delete it)",
       "Not public after the publish time (deleted, or held private by YouTube): Lucia's Early Release in GTA 6; Why Jason Stole a Car in GTA 6",
-      "Jason's Terrible Safehouse in GTA 6: 106 views, 0 likes, 0 comments (+1 since last report)",
+      "Jason's Terrible Safehouse in GTA 6: 106 views, 0 likes, 0 comments (+0 since last report)",
       "GTA 6 Lucia and Jason Reunion: 11 views, 0 likes, 0 comments (+0 since last report)",
+      "How Jason and Lucia First Met in GTA 6: 7 views, 0 likes, 0 comments (+5 since last report)",
       "Jason Tried to Protect Lucia in GTA 6: 5 views, 0 likes, 0 comments (+0 since last report)",
       "Lucia is Finally Out in GTA 6: 5 views, 0 likes, 0 comments (+0 since last report)",
-      "Cal's Hilarious Decorating Advice in GTA 6: 5 views, 1 likes, 0 comments (+0 since last report)",
       "Rendered but not found on YouTube yet: Why Lucia Went Back (GTA 6)"
     ]
   }
