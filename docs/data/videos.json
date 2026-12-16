@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T05:08:56+00:00",
+  "updated": "2026-12-16T06:46:17+00:00",
   "videos": [
     {
       "id": "002-lucia-went-back",
@@ -115,6 +115,10 @@
         {
           "date": "2026-12-15",
           "views": 1
+        },
+        {
+          "date": "2026-12-16",
+          "views": 1
         }
       ]
     },
@@ -190,6 +194,10 @@
         {
           "date": "2026-12-15",
           "views": 4
+        },
+        {
+          "date": "2026-12-16",
+          "views": 4
         }
       ]
     },
@@ -261,6 +269,10 @@
         {
           "date": "2026-12-15",
           "views": 5
+        },
+        {
+          "date": "2026-12-16",
+          "views": 5
         }
       ]
     },
@@ -328,6 +340,10 @@
         {
           "date": "2026-12-15",
           "views": 5
+        },
+        {
+          "date": "2026-12-16",
+          "views": 5
         }
       ]
     },
@@ -391,6 +407,10 @@
         {
           "date": "2026-12-15",
           "views": 11
+        },
+        {
+          "date": "2026-12-16",
+          "views": 11
         }
       ]
     },
@@ -450,6 +470,10 @@
         {
           "date": "2026-12-15",
           "views": 106
+        },
+        {
+          "date": "2026-12-16",
+          "views": 106
         }
       ]
     },
@@ -461,7 +485,7 @@
       "duration": 39.57,
       "voice": "piper",
       "youtube_id": "eNF6CUmYQoQ",
-      "views": 3,
+      "views": 2,
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-06T05:00:00Z",
@@ -505,6 +529,10 @@
         {
           "date": "2026-12-15",
           "views": 3
+        },
+        {
+          "date": "2026-12-16",
+          "views": 2
         }
       ]
     },
@@ -556,6 +584,10 @@
         {
           "date": "2026-12-15",
           "views": 4
+        },
+        {
+          "date": "2026-12-16",
+          "views": 4
         }
       ]
     },
@@ -603,6 +635,10 @@
         {
           "date": "2026-12-15",
           "views": 5
+        },
+        {
+          "date": "2026-12-16",
+          "views": 5
         }
       ]
     },
@@ -646,6 +682,10 @@
         {
           "date": "2026-12-15",
           "views": 5
+        },
+        {
+          "date": "2026-12-16",
+          "views": 5
         }
       ]
     },
@@ -685,6 +725,10 @@
         {
           "date": "2026-12-15",
           "views": 2
+        },
+        {
+          "date": "2026-12-16",
+          "views": 2
         }
       ]
     },
@@ -720,6 +764,10 @@
         {
           "date": "2026-12-15",
           "views": 4
+        },
+        {
+          "date": "2026-12-16",
+          "views": 4
         }
       ]
     },
@@ -731,7 +779,7 @@
       "duration": 28.11,
       "voice": "piper",
       "youtube_id": "trrs1H_aGzk",
-      "views": 2,
+      "views": 1,
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-12T05:00:00Z",
@@ -751,6 +799,10 @@
         {
           "date": "2026-12-15",
           "views": 2
+        },
+        {
+          "date": "2026-12-16",
+          "views": 1
         }
       ]
     },
@@ -778,6 +830,10 @@
         {
           "date": "2026-12-15",
           "views": 5
+        },
+        {
+          "date": "2026-12-16",
+          "views": 5
         }
       ]
     },
@@ -801,6 +857,10 @@
         {
           "date": "2026-12-15",
           "views": 7
+        },
+        {
+          "date": "2026-12-16",
+          "views": 7
         }
       ]
     },
@@ -820,6 +880,10 @@
         {
           "date": "2026-12-15",
           "views": 2
+        },
+        {
+          "date": "2026-12-16",
+          "views": 2
         }
       ]
     },
@@ -827,14 +891,20 @@
       "id": "021-no-refunds-scuba-diving-gta-6",
       "title": "No Refunds for Scuba Diving in GTA 6",
       "created": "2026-12-15T06:15:42+00:00",
-      "status": "scheduled",
+      "status": "published",
       "duration": 39.0,
       "voice": "piper",
       "youtube_id": "_ux3Jqk7-Fo",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 0,
-      "publish_at": "2026-12-16T05:00:00Z"
+      "publish_at": "2026-12-16T05:00:00Z",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "views": 1
+        }
+      ]
     },
     {
       "id": "022-lucias-parole-officer-showdown-in-gta-6",
@@ -952,18 +1022,24 @@
       "subscribers": 7,
       "views": 538,
       "videos": 125
+    },
+    {
+      "date": "2026-12-16",
+      "subscribers": 7,
+      "views": 542,
+      "videos": 126
     }
   ],
   "daily_report": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "lines": [
-      "Channel: 7 subscribers, 538 total views (+0 subscribers, +7 views since 2026-12-14)",
-      "Shorts: 20 created, 16 published",
-      "Scheduled: No Refunds for Scuba Diving in GTA 6 (goes public 2026-12-16T05:00:00Z unless you delete it)",
+      "Channel: 7 subscribers, 542 total views (+0 subscribers, +4 views since 2026-12-15)",
+      "Shorts: 21 created, 17 published",
+      "Scheduled: Lucia's Parole Officer Showdown in GTA 6 (goes public 2026-12-17T05:00:00Z unless you delete it)",
       "Not public after the publish time (deleted, or held private by YouTube): Lucia's Early Release in GTA 6; Why Jason Stole a Car in GTA 6",
       "Jason's Terrible Safehouse in GTA 6: 106 views, 0 likes, 0 comments (+0 since last report)",
       "GTA 6 Lucia and Jason Reunion: 11 views, 0 likes, 0 comments (+0 since last report)",
-      "How Jason and Lucia First Met in GTA 6: 7 views, 0 likes, 0 comments (+5 since last report)",
+      "How Jason and Lucia First Met in GTA 6: 7 views, 0 likes, 0 comments (+0 since last report)",
       "Jason Tried to Protect Lucia in GTA 6: 5 views, 0 likes, 0 comments (+0 since last report)",
       "Lucia is Finally Out in GTA 6: 5 views, 0 likes, 0 comments (+0 since last report)",
       "Rendered but not found on YouTube yet: Why Lucia Went Back (GTA 6)"
