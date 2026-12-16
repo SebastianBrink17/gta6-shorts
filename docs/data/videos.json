@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T07:43:03+00:00",
+  "updated": "2026-12-16T05:08:56+00:00",
   "videos": [
     {
       "id": "002-lucia-went-back",
@@ -835,6 +835,19 @@
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-16T05:00:00Z"
+    },
+    {
+      "id": "022-lucias-parole-officer-showdown-in-gta-6",
+      "title": "Lucia's Parole Officer Showdown in GTA 6",
+      "created": "2026-12-16T05:08:56+00:00",
+      "status": "scheduled",
+      "duration": 36.33,
+      "voice": "piper",
+      "youtube_id": "yePiKr2_ADs",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "publish_at": "2026-12-17T05:00:00Z"
     }
   ],
   "channel_history": [
