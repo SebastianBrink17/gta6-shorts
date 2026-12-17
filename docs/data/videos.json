@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T05:11:53+00:00",
+  "updated": "2026-12-17T06:46:27+00:00",
   "videos": [
     {
       "id": "002-lucia-went-back",
@@ -119,6 +119,10 @@
         {
           "date": "2026-12-16",
           "views": 1
+        },
+        {
+          "date": "2026-12-17",
+          "views": 1
         }
       ]
     },
@@ -198,6 +202,10 @@
         {
           "date": "2026-12-16",
           "views": 4
+        },
+        {
+          "date": "2026-12-17",
+          "views": 4
         }
       ]
     },
@@ -273,6 +281,10 @@
         {
           "date": "2026-12-16",
           "views": 5
+        },
+        {
+          "date": "2026-12-17",
+          "views": 5
         }
       ]
     },
@@ -344,6 +356,10 @@
         {
           "date": "2026-12-16",
           "views": 5
+        },
+        {
+          "date": "2026-12-17",
+          "views": 5
         }
       ]
     },
@@ -411,6 +427,10 @@
         {
           "date": "2026-12-16",
           "views": 11
+        },
+        {
+          "date": "2026-12-17",
+          "views": 11
         }
       ]
     },
@@ -474,6 +494,10 @@
         {
           "date": "2026-12-16",
           "views": 106
+        },
+        {
+          "date": "2026-12-17",
+          "views": 106
         }
       ]
     },
@@ -533,6 +557,10 @@
         {
           "date": "2026-12-16",
           "views": 2
+        },
+        {
+          "date": "2026-12-17",
+          "views": 2
         }
       ]
     },
@@ -588,6 +616,10 @@
         {
           "date": "2026-12-16",
           "views": 4
+        },
+        {
+          "date": "2026-12-17",
+          "views": 4
         }
       ]
     },
@@ -639,6 +671,10 @@
         {
           "date": "2026-12-16",
           "views": 5
+        },
+        {
+          "date": "2026-12-17",
+          "views": 5
         }
       ]
     },
@@ -686,6 +722,10 @@
         {
           "date": "2026-12-16",
           "views": 5
+        },
+        {
+          "date": "2026-12-17",
+          "views": 5
         }
       ]
     },
@@ -729,6 +769,10 @@
         {
           "date": "2026-12-16",
           "views": 2
+        },
+        {
+          "date": "2026-12-17",
+          "views": 2
         }
       ]
     },
@@ -768,6 +812,10 @@
         {
           "date": "2026-12-16",
           "views": 4
+        },
+        {
+          "date": "2026-12-17",
+          "views": 4
         }
       ]
     },
@@ -803,6 +851,10 @@
         {
           "date": "2026-12-16",
           "views": 1
+        },
+        {
+          "date": "2026-12-17",
+          "views": 1
         }
       ]
     },
@@ -834,6 +886,10 @@
         {
           "date": "2026-12-16",
           "views": 5
+        },
+        {
+          "date": "2026-12-17",
+          "views": 5
         }
       ]
     },
@@ -861,6 +917,10 @@
         {
           "date": "2026-12-16",
           "views": 7
+        },
+        {
+          "date": "2026-12-17",
+          "views": 7
         }
       ]
     },
@@ -884,6 +944,10 @@
         {
           "date": "2026-12-16",
           "views": 2
+        },
+        {
+          "date": "2026-12-17",
+          "views": 2
         }
       ]
     },
@@ -895,7 +959,7 @@
       "duration": 39.0,
       "voice": "piper",
       "youtube_id": "_ux3Jqk7-Fo",
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-16T05:00:00Z",
@@ -903,6 +967,10 @@
         {
           "date": "2026-12-16",
           "views": 1
+        },
+        {
+          "date": "2026-12-17",
+          "views": 2
         }
       ]
     },
@@ -910,14 +978,20 @@
       "id": "022-lucias-parole-officer-showdown-in-gta-6",
       "title": "Lucia's Parole Officer Showdown in GTA 6",
       "created": "2026-12-16T05:08:56+00:00",
-      "status": "scheduled",
+      "status": "published",
       "duration": 36.33,
       "voice": "piper",
       "youtube_id": "yePiKr2_ADs",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "publish_at": "2026-12-17T05:00:00Z"
+      "publish_at": "2026-12-17T05:00:00Z",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "views": 0
+        }
+      ]
     },
     {
       "id": "023-cal-hates-aaa-games-gta-6",
@@ -1041,14 +1115,20 @@
       "subscribers": 7,
       "views": 542,
       "videos": 126
+    },
+    {
+      "date": "2026-12-17",
+      "subscribers": 7,
+      "views": 546,
+      "videos": 127
     }
   ],
   "daily_report": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "lines": [
-      "Channel: 7 subscribers, 542 total views (+0 subscribers, +4 views since 2026-12-15)",
-      "Shorts: 21 created, 17 published",
-      "Scheduled: Lucia's Parole Officer Showdown in GTA 6 (goes public 2026-12-17T05:00:00Z unless you delete it)",
+      "Channel: 7 subscribers, 546 total views (+0 subscribers, +4 views since 2026-12-16)",
+      "Shorts: 22 created, 18 published",
+      "Scheduled: Cal Hates AAA Video Games in GTA 6 (goes public 2026-12-18T05:00:00Z unless you delete it)",
       "Not public after the publish time (deleted, or held private by YouTube): Lucia's Early Release in GTA 6; Why Jason Stole a Car in GTA 6",
       "Jason's Terrible Safehouse in GTA 6: 106 views, 0 likes, 0 comments (+0 since last report)",
       "GTA 6 Lucia and Jason Reunion: 11 views, 0 likes, 0 comments (+0 since last report)",
