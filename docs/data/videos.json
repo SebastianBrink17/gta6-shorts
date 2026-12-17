@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T06:46:17+00:00",
+  "updated": "2026-12-17T05:11:53+00:00",
   "videos": [
     {
       "id": "002-lucia-went-back",
@@ -918,6 +918,19 @@
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-17T05:00:00Z"
+    },
+    {
+      "id": "023-cal-hates-aaa-games-gta-6",
+      "title": "Cal Hates AAA Video Games in GTA 6",
+      "created": "2026-12-17T05:11:53+00:00",
+      "status": "scheduled",
+      "duration": 35.8,
+      "voice": "piper",
+      "youtube_id": "M27ifuYyAlk",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "publish_at": "2026-12-18T05:00:00Z"
     }
   ],
   "channel_history": [
