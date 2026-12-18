@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T06:46:27+00:00",
+  "updated": "2026-12-18T05:20:20+00:00",
   "videos": [
     {
       "id": "002-lucia-went-back",
@@ -1005,6 +1005,19 @@
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-18T05:00:00Z"
+    },
+    {
+      "id": "024-jason-finds-out-hes-a-dad-gta-6",
+      "title": "Jason Finds Out He's a Dad in GTA 6",
+      "created": "2026-12-18T05:20:20+00:00",
+      "status": "scheduled",
+      "duration": 34.81,
+      "voice": "piper",
+      "youtube_id": "yZwDu8cE9nw",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "publish_at": "2026-12-19T05:00:00Z"
     }
   ],
   "channel_history": [
