@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T05:20:20+00:00",
+  "updated": "2026-12-18T06:45:25+00:00",
   "videos": [
     {
       "id": "002-lucia-went-back",
@@ -123,6 +123,10 @@
         {
           "date": "2026-12-17",
           "views": 1
+        },
+        {
+          "date": "2026-12-18",
+          "views": 1
         }
       ]
     },
@@ -206,6 +210,10 @@
         {
           "date": "2026-12-17",
           "views": 4
+        },
+        {
+          "date": "2026-12-18",
+          "views": 4
         }
       ]
     },
@@ -285,6 +293,10 @@
         {
           "date": "2026-12-17",
           "views": 5
+        },
+        {
+          "date": "2026-12-18",
+          "views": 5
         }
       ]
     },
@@ -360,6 +372,10 @@
         {
           "date": "2026-12-17",
           "views": 5
+        },
+        {
+          "date": "2026-12-18",
+          "views": 5
         }
       ]
     },
@@ -431,6 +447,10 @@
         {
           "date": "2026-12-17",
           "views": 11
+        },
+        {
+          "date": "2026-12-18",
+          "views": 11
         }
       ]
     },
@@ -498,6 +518,10 @@
         {
           "date": "2026-12-17",
           "views": 106
+        },
+        {
+          "date": "2026-12-18",
+          "views": 106
         }
       ]
     },
@@ -561,6 +585,10 @@
         {
           "date": "2026-12-17",
           "views": 2
+        },
+        {
+          "date": "2026-12-18",
+          "views": 2
         }
       ]
     },
@@ -620,6 +648,10 @@
         {
           "date": "2026-12-17",
           "views": 4
+        },
+        {
+          "date": "2026-12-18",
+          "views": 4
         }
       ]
     },
@@ -675,6 +707,10 @@
         {
           "date": "2026-12-17",
           "views": 5
+        },
+        {
+          "date": "2026-12-18",
+          "views": 5
         }
       ]
     },
@@ -686,7 +722,7 @@
       "duration": 33.73,
       "voice": "piper",
       "youtube_id": "AC5fepy3Hl8",
-      "views": 5,
+      "views": 6,
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-09T05:00:00Z",
@@ -726,6 +762,10 @@
         {
           "date": "2026-12-17",
           "views": 5
+        },
+        {
+          "date": "2026-12-18",
+          "views": 6
         }
       ]
     },
@@ -773,6 +813,10 @@
         {
           "date": "2026-12-17",
           "views": 2
+        },
+        {
+          "date": "2026-12-18",
+          "views": 2
         }
       ]
     },
@@ -816,6 +860,10 @@
         {
           "date": "2026-12-17",
           "views": 4
+        },
+        {
+          "date": "2026-12-18",
+          "views": 4
         }
       ]
     },
@@ -855,6 +903,10 @@
         {
           "date": "2026-12-17",
           "views": 1
+        },
+        {
+          "date": "2026-12-18",
+          "views": 1
         }
       ]
     },
@@ -890,6 +942,10 @@
         {
           "date": "2026-12-17",
           "views": 5
+        },
+        {
+          "date": "2026-12-18",
+          "views": 5
         }
       ]
     },
@@ -921,6 +977,10 @@
         {
           "date": "2026-12-17",
           "views": 7
+        },
+        {
+          "date": "2026-12-18",
+          "views": 7
         }
       ]
     },
@@ -948,6 +1008,10 @@
         {
           "date": "2026-12-17",
           "views": 2
+        },
+        {
+          "date": "2026-12-18",
+          "views": 2
         }
       ]
     },
@@ -971,6 +1035,10 @@
         {
           "date": "2026-12-17",
           "views": 2
+        },
+        {
+          "date": "2026-12-18",
+          "views": 2
         }
       ]
     },
@@ -982,7 +1050,7 @@
       "duration": 36.33,
       "voice": "piper",
       "youtube_id": "yePiKr2_ADs",
-      "views": 0,
+      "views": 2,
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-17T05:00:00Z",
@@ -990,6 +1058,10 @@
         {
           "date": "2026-12-17",
           "views": 0
+        },
+        {
+          "date": "2026-12-18",
+          "views": 2
         }
       ]
     },
@@ -997,14 +1069,20 @@
       "id": "023-cal-hates-aaa-games-gta-6",
       "title": "Cal Hates AAA Video Games in GTA 6",
       "created": "2026-12-17T05:11:53+00:00",
-      "status": "scheduled",
+      "status": "published",
       "duration": 35.8,
       "voice": "piper",
       "youtube_id": "M27ifuYyAlk",
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "publish_at": "2026-12-18T05:00:00Z"
+      "publish_at": "2026-12-18T05:00:00Z",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "views": 0
+        }
+      ]
     },
     {
       "id": "024-jason-finds-out-hes-a-dad-gta-6",
@@ -1134,20 +1212,26 @@
       "subscribers": 7,
       "views": 546,
       "videos": 127
+    },
+    {
+      "date": "2026-12-18",
+      "subscribers": 7,
+      "views": 549,
+      "videos": 128
     }
   ],
   "daily_report": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "lines": [
-      "Channel: 7 subscribers, 546 total views (+0 subscribers, +4 views since 2026-12-16)",
-      "Shorts: 22 created, 18 published",
-      "Scheduled: Cal Hates AAA Video Games in GTA 6 (goes public 2026-12-18T05:00:00Z unless you delete it)",
+      "Channel: 7 subscribers, 549 total views (+0 subscribers, +3 views since 2026-12-17)",
+      "Shorts: 23 created, 19 published",
+      "Scheduled: Jason Finds Out He's a Dad in GTA 6 (goes public 2026-12-19T05:00:00Z unless you delete it)",
       "Not public after the publish time (deleted, or held private by YouTube): Lucia's Early Release in GTA 6; Why Jason Stole a Car in GTA 6",
       "Jason's Terrible Safehouse in GTA 6: 106 views, 0 likes, 0 comments (+0 since last report)",
       "GTA 6 Lucia and Jason Reunion: 11 views, 0 likes, 0 comments (+0 since last report)",
       "How Jason and Lucia First Met in GTA 6: 7 views, 0 likes, 0 comments (+0 since last report)",
+      "Hunting Spanish Doubloons in GTA 6: 6 views, 0 likes, 0 comments (+1 since last report)",
       "Jason Tried to Protect Lucia in GTA 6: 5 views, 0 likes, 0 comments (+0 since last report)",
-      "Lucia is Finally Out in GTA 6: 5 views, 0 likes, 0 comments (+0 since last report)",
       "Rendered but not found on YouTube yet: Why Lucia Went Back (GTA 6)"
     ]
   }
