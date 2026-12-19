@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T05:02:42+00:00",
+  "updated": "2026-12-19T06:39:03+00:00",
   "videos": [
     {
       "id": "002-lucia-went-back",
@@ -127,6 +127,10 @@
         {
           "date": "2026-12-18",
           "views": 1
+        },
+        {
+          "date": "2026-12-19",
+          "views": 1
         }
       ]
     },
@@ -214,6 +218,10 @@
         {
           "date": "2026-12-18",
           "views": 4
+        },
+        {
+          "date": "2026-12-19",
+          "views": 4
         }
       ]
     },
@@ -297,6 +305,10 @@
         {
           "date": "2026-12-18",
           "views": 5
+        },
+        {
+          "date": "2026-12-19",
+          "views": 5
         }
       ]
     },
@@ -308,7 +320,7 @@
       "duration": 20.11,
       "voice": "piper",
       "youtube_id": "3FxzSpuJK-8",
-      "views": 5,
+      "views": 6,
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-03T05:00:00Z",
@@ -376,6 +388,10 @@
         {
           "date": "2026-12-18",
           "views": 5
+        },
+        {
+          "date": "2026-12-19",
+          "views": 6
         }
       ]
     },
@@ -387,7 +403,7 @@
       "duration": 18.3,
       "voice": "piper",
       "youtube_id": "Exzbu4cuqP4",
-      "views": 11,
+      "views": 12,
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-04T05:00:00Z",
@@ -451,6 +467,10 @@
         {
           "date": "2026-12-18",
           "views": 11
+        },
+        {
+          "date": "2026-12-19",
+          "views": 12
         }
       ]
     },
@@ -522,6 +542,10 @@
         {
           "date": "2026-12-18",
           "views": 106
+        },
+        {
+          "date": "2026-12-19",
+          "views": 106
         }
       ]
     },
@@ -589,6 +613,10 @@
         {
           "date": "2026-12-18",
           "views": 2
+        },
+        {
+          "date": "2026-12-19",
+          "views": 2
         }
       ]
     },
@@ -652,6 +680,10 @@
         {
           "date": "2026-12-18",
           "views": 4
+        },
+        {
+          "date": "2026-12-19",
+          "views": 4
         }
       ]
     },
@@ -711,6 +743,10 @@
         {
           "date": "2026-12-18",
           "views": 5
+        },
+        {
+          "date": "2026-12-19",
+          "views": 5
         }
       ]
     },
@@ -766,6 +802,10 @@
         {
           "date": "2026-12-18",
           "views": 6
+        },
+        {
+          "date": "2026-12-19",
+          "views": 6
         }
       ]
     },
@@ -817,6 +857,10 @@
         {
           "date": "2026-12-18",
           "views": 2
+        },
+        {
+          "date": "2026-12-19",
+          "views": 2
         }
       ]
     },
@@ -864,6 +908,10 @@
         {
           "date": "2026-12-18",
           "views": 4
+        },
+        {
+          "date": "2026-12-19",
+          "views": 4
         }
       ]
     },
@@ -907,6 +955,10 @@
         {
           "date": "2026-12-18",
           "views": 1
+        },
+        {
+          "date": "2026-12-19",
+          "views": 1
         }
       ]
     },
@@ -946,6 +998,10 @@
         {
           "date": "2026-12-18",
           "views": 5
+        },
+        {
+          "date": "2026-12-19",
+          "views": 5
         }
       ]
     },
@@ -981,6 +1037,10 @@
         {
           "date": "2026-12-18",
           "views": 7
+        },
+        {
+          "date": "2026-12-19",
+          "views": 7
         }
       ]
     },
@@ -1012,6 +1072,10 @@
         {
           "date": "2026-12-18",
           "views": 2
+        },
+        {
+          "date": "2026-12-19",
+          "views": 2
         }
       ]
     },
@@ -1039,6 +1103,10 @@
         {
           "date": "2026-12-18",
           "views": 2
+        },
+        {
+          "date": "2026-12-19",
+          "views": 2
         }
       ]
     },
@@ -1050,7 +1118,7 @@
       "duration": 36.33,
       "voice": "piper",
       "youtube_id": "yePiKr2_ADs",
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-17T05:00:00Z",
@@ -1062,6 +1130,10 @@
         {
           "date": "2026-12-18",
           "views": 2
+        },
+        {
+          "date": "2026-12-19",
+          "views": 3
         }
       ]
     },
@@ -1073,7 +1145,7 @@
       "duration": 35.8,
       "voice": "piper",
       "youtube_id": "M27ifuYyAlk",
-      "views": 0,
+      "views": 6,
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-18T05:00:00Z",
@@ -1081,6 +1153,10 @@
         {
           "date": "2026-12-18",
           "views": 0
+        },
+        {
+          "date": "2026-12-19",
+          "views": 6
         }
       ]
     },
@@ -1088,14 +1164,20 @@
       "id": "024-jason-finds-out-hes-a-dad-gta-6",
       "title": "Jason Finds Out He's a Dad in GTA 6",
       "created": "2026-12-18T05:20:20+00:00",
-      "status": "scheduled",
+      "status": "published",
       "duration": 34.81,
       "voice": "piper",
       "youtube_id": "yZwDu8cE9nw",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 0,
-      "publish_at": "2026-12-19T05:00:00Z"
+      "publish_at": "2026-12-19T05:00:00Z",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "views": 1
+        }
+      ]
     },
     {
       "id": "025-sir-todd-bancroft-discovery-gta-6",
@@ -1231,20 +1313,26 @@
       "subscribers": 7,
       "views": 549,
       "videos": 128
+    },
+    {
+      "date": "2026-12-19",
+      "subscribers": 7,
+      "views": 557,
+      "videos": 130
     }
   ],
   "daily_report": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "lines": [
-      "Channel: 7 subscribers, 549 total views (+0 subscribers, +3 views since 2026-12-17)",
-      "Shorts: 23 created, 19 published",
-      "Scheduled: Jason Finds Out He's a Dad in GTA 6 (goes public 2026-12-19T05:00:00Z unless you delete it)",
+      "Channel: 7 subscribers, 557 total views (+0 subscribers, +8 views since 2026-12-18)",
+      "Shorts: 24 created, 20 published",
+      "Scheduled: Sir Todd Bancroft's Bizarre Discovery in GTA 6 (goes public 2026-12-20T05:00:00Z unless you delete it)",
       "Not public after the publish time (deleted, or held private by YouTube): Lucia's Early Release in GTA 6; Why Jason Stole a Car in GTA 6",
       "Jason's Terrible Safehouse in GTA 6: 106 views, 0 likes, 0 comments (+0 since last report)",
-      "GTA 6 Lucia and Jason Reunion: 11 views, 0 likes, 0 comments (+0 since last report)",
+      "GTA 6 Lucia and Jason Reunion: 12 views, 0 likes, 0 comments (+1 since last report)",
       "How Jason and Lucia First Met in GTA 6: 7 views, 0 likes, 0 comments (+0 since last report)",
-      "Hunting Spanish Doubloons in GTA 6: 6 views, 0 likes, 0 comments (+1 since last report)",
-      "Jason Tried to Protect Lucia in GTA 6: 5 views, 0 likes, 0 comments (+0 since last report)",
+      "Lucia is Finally Out in GTA 6: 6 views, 0 likes, 0 comments (+1 since last report)",
+      "Hunting Spanish Doubloons in GTA 6: 6 views, 0 likes, 0 comments (+0 since last report)",
       "Rendered but not found on YouTube yet: Why Lucia Went Back (GTA 6)"
     ]
   }
