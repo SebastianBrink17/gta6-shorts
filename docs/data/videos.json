@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T06:45:25+00:00",
+  "updated": "2026-12-19T05:02:42+00:00",
   "videos": [
     {
       "id": "002-lucia-went-back",
@@ -1096,6 +1096,19 @@
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-19T05:00:00Z"
+    },
+    {
+      "id": "025-sir-todd-bancroft-discovery-gta-6",
+      "title": "Sir Todd Bancroft's Bizarre Discovery in GTA 6",
+      "created": "2026-12-19T05:02:42+00:00",
+      "status": "scheduled",
+      "duration": 38.27,
+      "voice": "piper",
+      "youtube_id": "G7VQTJ6T2oo",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "publish_at": "2026-12-20T05:00:00Z"
     }
   ],
   "channel_history": [
