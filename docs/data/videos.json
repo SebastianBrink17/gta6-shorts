@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T06:52:33+00:00",
+  "updated": "2026-12-25T05:29:23+00:00",
   "videos": [
     {
       "id": "002-lucia-went-back",
@@ -1713,6 +1713,19 @@
           "views": 1
         }
       ]
+    },
+    {
+      "id": "030-becoming-dive-bros-in-gta-6",
+      "title": "Becoming Dive Bros in GTA 6",
+      "created": "2026-12-25T05:29:23+00:00",
+      "status": "scheduled",
+      "duration": 25.37,
+      "voice": "piper",
+      "youtube_id": "X4strMq_D4w",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "publish_at": "2026-12-26T05:00:00Z"
     }
   ],
   "channel_history": [
