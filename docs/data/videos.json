@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T06:54:29+00:00",
+  "updated": "2026-12-26T05:11:40+00:00",
   "videos": [
     {
       "id": "002-lucia-went-back",
@@ -1826,6 +1826,19 @@
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-26T05:00:00Z"
+    },
+    {
+      "id": "031-how-car-theft-works-in-gta-6",
+      "title": "How Car Theft Works in GTA 6",
+      "created": "2026-12-26T05:11:40+00:00",
+      "status": "scheduled",
+      "duration": 40.67,
+      "voice": "piper",
+      "youtube_id": "rO884IJ73Uc",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "publish_at": "2026-12-27T05:00:00Z"
     }
   ],
   "channel_history": [
