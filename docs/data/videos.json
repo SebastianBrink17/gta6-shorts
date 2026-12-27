@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T06:42:10+00:00",
+  "updated": "2026-12-27T05:15:03+00:00",
   "videos": [
     {
       "id": "002-lucia-went-back",
@@ -1945,6 +1945,19 @@
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-27T05:00:00Z"
+    },
+    {
+      "id": "032-cantons-dream-party-boat-gta-6",
+      "title": "Canton's Dream Party Boat in GTA 6",
+      "created": "2026-12-27T05:15:03+00:00",
+      "status": "scheduled",
+      "duration": 27.31,
+      "voice": "piper",
+      "youtube_id": "J0fn_jEnZfY",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "publish_at": "2026-12-28T05:00:00Z"
     }
   ],
   "channel_history": [
