@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T05:15:03+00:00",
+  "updated": "2026-12-27T06:43:19+00:00",
   "videos": [
     {
       "id": "002-lucia-went-back",
@@ -159,6 +159,10 @@
         {
           "date": "2026-12-26",
           "views": 1
+        },
+        {
+          "date": "2026-12-27",
+          "views": 1
         }
       ]
     },
@@ -278,6 +282,10 @@
         {
           "date": "2026-12-26",
           "views": 4
+        },
+        {
+          "date": "2026-12-27",
+          "views": 4
         }
       ]
     },
@@ -393,6 +401,10 @@
         {
           "date": "2026-12-26",
           "views": 5
+        },
+        {
+          "date": "2026-12-27",
+          "views": 5
         }
       ]
     },
@@ -504,6 +516,10 @@
         {
           "date": "2026-12-26",
           "views": 6
+        },
+        {
+          "date": "2026-12-27",
+          "views": 6
         }
       ]
     },
@@ -611,6 +627,10 @@
         {
           "date": "2026-12-26",
           "views": 12
+        },
+        {
+          "date": "2026-12-27",
+          "views": 12
         }
       ]
     },
@@ -622,7 +642,7 @@
       "duration": 30.78,
       "voice": "piper",
       "youtube_id": "ZLaZxhMGhvY",
-      "views": 106,
+      "views": 108,
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-05T05:00:00Z",
@@ -714,6 +734,10 @@
         {
           "date": "2026-12-26",
           "views": 106
+        },
+        {
+          "date": "2026-12-27",
+          "views": 108
         }
       ]
     },
@@ -813,6 +837,10 @@
         {
           "date": "2026-12-26",
           "views": 2
+        },
+        {
+          "date": "2026-12-27",
+          "views": 2
         }
       ]
     },
@@ -908,6 +936,10 @@
         {
           "date": "2026-12-26",
           "views": 6
+        },
+        {
+          "date": "2026-12-27",
+          "views": 6
         }
       ]
     },
@@ -999,6 +1031,10 @@
         {
           "date": "2026-12-26",
           "views": 6
+        },
+        {
+          "date": "2026-12-27",
+          "views": 6
         }
       ]
     },
@@ -1086,6 +1122,10 @@
         {
           "date": "2026-12-26",
           "views": 6
+        },
+        {
+          "date": "2026-12-27",
+          "views": 6
         }
       ]
     },
@@ -1169,6 +1209,10 @@
         {
           "date": "2026-12-26",
           "views": 2
+        },
+        {
+          "date": "2026-12-27",
+          "views": 2
         }
       ]
     },
@@ -1248,6 +1292,10 @@
         {
           "date": "2026-12-26",
           "views": 4
+        },
+        {
+          "date": "2026-12-27",
+          "views": 4
         }
       ]
     },
@@ -1323,6 +1371,10 @@
         {
           "date": "2026-12-26",
           "views": 1
+        },
+        {
+          "date": "2026-12-27",
+          "views": 1
         }
       ]
     },
@@ -1394,6 +1446,10 @@
         {
           "date": "2026-12-26",
           "views": 5
+        },
+        {
+          "date": "2026-12-27",
+          "views": 5
         }
       ]
     },
@@ -1461,6 +1517,10 @@
         {
           "date": "2026-12-26",
           "views": 7
+        },
+        {
+          "date": "2026-12-27",
+          "views": 7
         }
       ]
     },
@@ -1524,6 +1584,10 @@
         {
           "date": "2026-12-26",
           "views": 2
+        },
+        {
+          "date": "2026-12-27",
+          "views": 2
         }
       ]
     },
@@ -1583,6 +1647,10 @@
         {
           "date": "2026-12-26",
           "views": 4
+        },
+        {
+          "date": "2026-12-27",
+          "views": 4
         }
       ]
     },
@@ -1594,7 +1662,7 @@
       "duration": 36.33,
       "voice": "piper",
       "youtube_id": "yePiKr2_ADs",
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-17T05:00:00Z",
@@ -1638,6 +1706,10 @@
         {
           "date": "2026-12-26",
           "views": 3
+        },
+        {
+          "date": "2026-12-27",
+          "views": 4
         }
       ]
     },
@@ -1649,7 +1721,7 @@
       "duration": 35.8,
       "voice": "piper",
       "youtube_id": "M27ifuYyAlk",
-      "views": 13,
+      "views": 14,
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-18T05:00:00Z",
@@ -1689,6 +1761,10 @@
         {
           "date": "2026-12-26",
           "views": 13
+        },
+        {
+          "date": "2026-12-27",
+          "views": 14
         }
       ]
     },
@@ -1700,7 +1776,7 @@
       "duration": 34.81,
       "voice": "piper",
       "youtube_id": "yZwDu8cE9nw",
-      "views": 4,
+      "views": 5,
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-19T05:00:00Z",
@@ -1736,6 +1812,10 @@
         {
           "date": "2026-12-26",
           "views": 4
+        },
+        {
+          "date": "2026-12-27",
+          "views": 5
         }
       ]
     },
@@ -1747,7 +1827,7 @@
       "duration": 38.27,
       "voice": "piper",
       "youtube_id": "G7VQTJ6T2oo",
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-20T05:00:00Z",
@@ -1779,6 +1859,10 @@
         {
           "date": "2026-12-26",
           "views": 3
+        },
+        {
+          "date": "2026-12-27",
+          "views": 4
         }
       ]
     },
@@ -1818,6 +1902,10 @@
         {
           "date": "2026-12-26",
           "views": 3
+        },
+        {
+          "date": "2026-12-27",
+          "views": 3
         }
       ]
     },
@@ -1853,6 +1941,10 @@
         {
           "date": "2026-12-26",
           "views": 6
+        },
+        {
+          "date": "2026-12-27",
+          "views": 6
         }
       ]
     },
@@ -1884,6 +1976,10 @@
         {
           "date": "2026-12-26",
           "views": 39
+        },
+        {
+          "date": "2026-12-27",
+          "views": 39
         }
       ]
     },
@@ -1911,6 +2007,10 @@
         {
           "date": "2026-12-26",
           "views": 1
+        },
+        {
+          "date": "2026-12-27",
+          "views": 1
         }
       ]
     },
@@ -1930,6 +2030,10 @@
         {
           "date": "2026-12-26",
           "views": 1
+        },
+        {
+          "date": "2026-12-27",
+          "views": 1
         }
       ]
     },
@@ -1937,14 +2041,20 @@
       "id": "031-how-car-theft-works-in-gta-6",
       "title": "How Car Theft Works in GTA 6",
       "created": "2026-12-26T05:11:40+00:00",
-      "status": "scheduled",
+      "status": "published",
       "duration": 40.67,
       "voice": "piper",
       "youtube_id": "rO884IJ73Uc",
-      "views": 0,
+      "views": 2,
       "likes": 0,
       "comments": 0,
-      "publish_at": "2026-12-27T05:00:00Z"
+      "publish_at": "2026-12-27T05:00:00Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 2
+        }
+      ]
     },
     {
       "id": "032-cantons-dream-party-boat-gta-6",
@@ -2128,18 +2238,24 @@
       "subscribers": 7,
       "views": 630,
       "videos": 138
+    },
+    {
+      "date": "2026-12-27",
+      "subscribers": 7,
+      "views": 639,
+      "videos": 139
     }
   ],
   "daily_report": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "lines": [
-      "Channel: 7 subscribers, 630 total views (+0 subscribers, +5 views since 2026-12-25)",
-      "Shorts: 30 created, 26 published",
-      "Scheduled: How Car Theft Works in GTA 6 (goes public 2026-12-27T05:00:00Z unless you delete it)",
+      "Channel: 7 subscribers, 639 total views (+0 subscribers, +9 views since 2026-12-26)",
+      "Shorts: 31 created, 27 published",
+      "Scheduled: Canton's Dream Party Boat in GTA 6 (goes public 2026-12-28T05:00:00Z unless you delete it)",
       "Not public after the publish time (deleted, or held private by YouTube): Lucia's Early Release in GTA 6; Why Jason Stole a Car in GTA 6",
-      "Jason's Terrible Safehouse in GTA 6: 106 views, 0 likes, 0 comments (+0 since last report)",
+      "Jason's Terrible Safehouse in GTA 6: 108 views, 0 likes, 0 comments (+2 since last report)",
       "Why Lucia Won't Call Tommy in GTA 6: 39 views, 0 likes, 0 comments (+0 since last report)",
-      "Cal Hates AAA Video Games in GTA 6: 13 views, 0 likes, 0 comments (+2 since last report)",
+      "Cal Hates AAA Video Games in GTA 6: 14 views, 0 likes, 0 comments (+1 since last report)",
       "GTA 6 Lucia and Jason Reunion: 12 views, 0 likes, 0 comments (+0 since last report)",
       "How Jason and Lucia First Met in GTA 6: 7 views, 0 likes, 0 comments (+0 since last report)",
       "Rendered but not found on YouTube yet: Why Lucia Went Back (GTA 6)"
