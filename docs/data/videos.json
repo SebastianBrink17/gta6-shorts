@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T06:43:19+00:00",
+  "updated": "2026-12-28T05:44:29+00:00",
   "videos": [
     {
       "id": "002-lucia-went-back",
@@ -2068,6 +2068,19 @@
       "likes": 0,
       "comments": 0,
       "publish_at": "2026-12-28T05:00:00Z"
+    },
+    {
+      "id": "033-why-lucia-wont-call-her-son-in-gta-6",
+      "title": "Why Lucia Won't Call Her Son in GTA 6",
+      "created": "2026-12-28T05:44:29+00:00",
+      "status": "scheduled",
+      "duration": 21.97,
+      "voice": "piper",
+      "youtube_id": "M97xrFjP12Q",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "publish_at": "2026-12-29T05:00:00Z"
     }
   ],
   "channel_history": [
