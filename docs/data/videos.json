@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T14:39:16+00:00",
+  "updated": "2027-01-02T11:41:42+00:00",
   "videos": [
     {
       "id": "002-lucia-went-back",
@@ -2743,6 +2743,19 @@
       "likes": 0,
       "comments": 0,
       "publish_at": "2027-01-02T05:00:00Z"
+    },
+    {
+      "id": "038-lucias-desperate-call-for-help-in-gta-6",
+      "title": "Lucia's Desperate Call in GTA 6",
+      "created": "2027-01-02T11:41:42+00:00",
+      "status": "scheduled",
+      "duration": 18.3,
+      "voice": "piper",
+      "youtube_id": "YEpVo9eO-NE",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "publish_at": "2027-01-03T05:00:00Z"
     }
   ],
   "channel_history": [
